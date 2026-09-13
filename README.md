@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# jfranzo.com — Portfolio Site
 
-## Getting Started
+Next.js 16 · TypeScript · Tailwind CSS v4 · Framer Motion · MDX
 
-First, run the development server:
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+> `dev`/`build` are pinned to `--webpack` in `package.json` — Turbopack's persistent
+> cache hits a Windows file-lock error on this machine/drive. Safe to try dropping
+> the flag later if you move to a different machine or Turbopack fixes it.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Editing content
 
-## Learn More
+- **Resume data / experience / skills** — `src/lib/data.ts`. One file, plain
+  objects, no build step needed to see changes.
+- **Case studies** — `content/projects/*.mdx`. Duplicate
+  `multi-agent-llmops-platform.mdx` for each real project (it has an in-file
+  comment with the steps), drop a real screenshot in
+  `public/images/projects/`, and point `cover` at it.
+- **Blog posts** — `content/blog/*.mdx`. Duplicate `welcome-to-the-blog.mdx`,
+  set `draft: false` when ready to publish (draft posts render at their URL but
+  are hidden from `/blog` and the sitemap).
+- **Resume PDF** — `public/resume.pdf` is a generated placeholder built from the
+  same data as the site. Regenerate it (or replace it with a designed PDF) any
+  time the resume content changes.
 
-To learn more about Next.js, take a look at the following resources:
+## Contact form
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`src/app/api/contact/route.ts` sends through [Resend](https://resend.com) if
+`RESEND_API_KEY` is set (`.env.local`, and in your host's env vars for
+production). Without a key, the form falls back to opening the visitor's email
+client with the message pre-filled — so it works with zero setup, just less
+seamlessly.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+RESEND_API_KEY=...
+RESEND_FROM_EMAIL="Portfolio <you@yourdomain.com>"   # optional, needs a verified Resend domain
+```
 
-## Deploy on Vercel
+## Deploying
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built for [Vercel](https://vercel.com/new): import the repo, point the
+`jfranzo.com` domain at it in Project Settings → Domains, add the `RESEND_*`
+env vars, deploy.
