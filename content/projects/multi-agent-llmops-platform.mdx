@@ -1,0 +1,96 @@
+---
+title: "Multi-Agent LLMOps Platform for Enterprise Workflow Automation"
+slug: "multi-agent-llmops-platform"
+summary: "Architected an autonomous multi-agent system that decomposes enterprise tasks and orchestrates tool use across pipelines, cutting manual workflow time by 65%."
+cover: "/images/projects/placeholder-cover.svg"
+role: "Lead AI Engineer"
+company: "Belitsoft"
+period: "2024 – Present"
+stack: ["LangChain", "AutoGen", "CrewAI", "FastAPI", "Next.js", "Pinecone", "LoRA / PEFT"]
+metrics:
+  - label: "Manual effort reduced"
+    value: "65%"
+  - label: "Task turnaround"
+    value: "4.2x faster"
+  - label: "Agents in production"
+    value: "12+"
+links:
+  demo: ""
+  github: ""
+  writeup: ""
+featured: true
+order: 1
+audiences: ["recruiter", "startup", "engineer"]
+---
+
+{/*
+  TEMPLATE — copy this file for each real case study, then:
+  1. Rename the file to your project's slug, e.g. legal-rag-pipeline.mdx
+  2. Update every frontmatter field above (title, summary, stack, metrics, links, company, period)
+  3. Replace /images/projects/placeholder-cover.svg with a real screenshot or diagram
+     in public/images/projects/, and update `cover` above
+  4. Rewrite the four sections below with your project's real specifics
+  5. Remove this comment block
+*/}
+
+## The Problem
+
+Enterprise teams were losing significant time to multi-step workflows that required
+constant human hand-off between research, drafting, review, and system updates — no
+single tool covered the full task, so people became the integration layer. The goal
+was to design a system that could take a task described in natural language, break it
+into sub-tasks, choose the right tools for each one, and complete the full workflow
+autonomously while staying auditable enough for enterprise compliance.
+
+## Approach & Architecture
+
+- **Task decomposition layer** — an orchestrator agent (built with LangChain +
+  CrewAI) parses incoming requests and plans a directed sequence of sub-tasks,
+  assigning each to a specialized worker agent (research, retrieval, drafting,
+  validation).
+- **Tool-use & retrieval** — worker agents call internal APIs and a RAG layer backed
+  by Pinecone for domain knowledge, with re-ranking to keep grounding tight and
+  reduce hallucinated steps.
+- **Domain adaptation** — LoRA/PEFT fine-tuning on top of a base model adapted the
+  system to industry-specific terminology and task patterns without the cost of full
+  fine-tuning.
+- **LLMOps backbone** — prompt versioning, automated evaluation sets, and A/B testing
+  gated every change before rollout; observability tracked per-agent latency, cost,
+  and failure modes in production.
+- **Guardrails** — a validation agent reviewed outputs against policy and confidence
+  thresholds before anything reached a human, with full audit trails for compliance
+  review.
+- **Delivery** — a FastAPI backend served the agent graph; a Next.js/React frontend
+  gave operators visibility into in-flight tasks, intervention points, and run history.
+
+```mermaid
+flowchart LR
+  U[User request] --> O[Orchestrator agent]
+  O --> R[Research agent]
+  O --> D[Drafting agent]
+  R --> V[(Vector DB / RAG)]
+  D --> V
+  R --> C[Validation agent]
+  D --> C
+  C -->|approved| S[System of record]
+  C -->|flagged| H[Human review]
+```
+
+## Results & Impact
+
+- Cut manual workflow time by **65%** across the target task categories.
+- Reduced average task turnaround from days to hours — **4.2x faster** end-to-end.
+- Scaled to **12+ specialized agents** running continuously in production with
+  observability and rollback in place.
+- Established a reusable LLMOps pipeline (eval → A/B test → rollout) later reused
+  across three additional internal AI products.
+
+## Lessons Learned
+
+Autonomy and auditability are usually in tension — the unlock here was treating the
+validation agent as a first-class citizen in the architecture rather than a
+bolt-on check, which made it possible to grant the system more autonomy over time
+without losing the trust of compliance stakeholders. The other big lesson: agent
+observability (cost, latency, and failure-mode tracking per agent, not just
+per-request) was what actually made iteration fast — without it, debugging a
+multi-agent chain is close to impossible.
