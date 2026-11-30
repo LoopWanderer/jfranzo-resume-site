@@ -19,10 +19,27 @@ Open [http://localhost:3000](http://localhost:3000).
 
 - **Resume data / experience / skills** — `src/lib/data.ts`. One file, plain
   objects, no build step needed to see changes.
-- **Case studies** — `content/projects/*.mdx`. Duplicate
-  `multi-agent-llmops-platform.mdx` for each real project (it has an in-file
-  comment with the steps), drop a real screenshot in
-  `public/images/projects/`, and point `cover` at it.
+- **Case studies** — `content/projects/<slug>.md`, one shortened case study per
+  project (frontmatter + plain Markdown; `.md` is rendered as CommonMark + GFM,
+  so `<` and `{` in prose are safe). `content/projects/aloan.md` is the
+  reference for structure and frontmatter. Images live in
+  `public/images/projects/<slug>/` (`1-cover.webp` … `5-*.webp`).
+  - **Taxonomy** — `content/taxonomy/`: `naics-industries.csv` (the 200 typical
+    US industries; `industries` must use its names exactly),
+    `skill-areas.json` (the 12 umbrella skills; `skillAreas` must use them) and
+    `upwork-skills.md` (the full skill list; `skills` must use its names
+    exactly).
+  - **Adding a portfolio** — add the folder → slug pair to
+    `scripts/portfolio-sources.json`, run
+    `node scripts/import-portfolio-images.mjs` (reads `../Portfolios`
+    read-only, writes WebP images), write `content/projects/<slug>.md`, then
+    run `node scripts/validate-case-studies.mjs` until it reports 0 errors.
+  - **Featured** — `featured: true` (+ optional `order`) puts a project on the
+    home page (first 6) and first in "Next up" order.
+  - `/projects` groups projects by their first industry's sector. The tags on
+    each case study page link to a filtered list (e.g.
+    `/projects?area=computer-vision`, `?skill=langgraph`), which shows the
+    active filters with a "Show all projects" link.
 - **Blog posts** — `content/blog/*.mdx`. Duplicate `welcome-to-the-blog.mdx`,
   set `draft: false` when ready to publish (draft posts render at their URL but
   are hidden from `/blog` and the sitemap).

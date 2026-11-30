@@ -5,11 +5,11 @@ import { StatCard } from "@/components/stat-card";
 import { SectionHeading } from "@/components/section-heading";
 import { ProjectCard } from "@/components/project-card";
 import { RevealGroup } from "@/components/reveal";
-import { getAllProjects } from "@/lib/projects";
+import { getFeaturedProjects, toSummary } from "@/lib/projects";
 import { getAllPosts } from "@/lib/blog";
 
 export default function Home() {
-  const projects = getAllProjects().slice(0, 3);
+  const projects = getFeaturedProjects(6).map(toSummary);
   const posts = getAllPosts().slice(0, 2);
 
   return (
@@ -19,9 +19,9 @@ export default function Home() {
       <section className="mx-auto max-w-6xl px-6 pb-20">
         <RevealGroup className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           <StatCard value="8+" label="Years in production AI" />
-          <StatCard value="3" label="Companies shipping AI at scale" />
-          <StatCard value="12+" label="Agents run in production" />
-          <StatCard value="65%" label="Manual effort cut on flagship project" />
+          <StatCard value="40" label="Production AI projects" />
+          <StatCard value="24+" label="Agents run in production" />
+          <StatCard value="99.5%+" label="Production success rate" />
         </RevealGroup>
       </section>
 

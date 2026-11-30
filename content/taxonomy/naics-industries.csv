@@ -1,0 +1,201 @@
+﻿no,sector_code,sector_name,naics_code,industry
+1,11,"Agriculture, Forestry, Fishing and Hunting",111110,Soybean Farming
+2,11,"Agriculture, Forestry, Fishing and Hunting",111140,Wheat Farming
+3,11,"Agriculture, Forestry, Fishing and Hunting",111150,Corn Farming
+4,11,"Agriculture, Forestry, Fishing and Hunting",111211,Potato Farming
+5,11,"Agriculture, Forestry, Fishing and Hunting",111310,Orange Groves
+6,11,"Agriculture, Forestry, Fishing and Hunting",111331,Apple Orchards
+7,11,"Agriculture, Forestry, Fishing and Hunting",111332,Grape Vineyards
+8,11,"Agriculture, Forestry, Fishing and Hunting",111421,Nursery and Tree Production
+9,11,"Agriculture, Forestry, Fishing and Hunting",112111,Beef Cattle Ranching and Farming
+10,11,"Agriculture, Forestry, Fishing and Hunting",112120,Dairy Cattle and Milk Production
+11,21,"Mining, Quarrying, and Oil and Gas Extraction",211120,Crude Petroleum Extraction
+12,21,"Mining, Quarrying, and Oil and Gas Extraction",211130,Natural Gas Extraction
+13,21,"Mining, Quarrying, and Oil and Gas Extraction",212114,Surface Coal Mining
+14,21,"Mining, Quarrying, and Oil and Gas Extraction",212115,Underground Coal Mining
+15,21,"Mining, Quarrying, and Oil and Gas Extraction",212210,Iron Ore Mining
+16,21,"Mining, Quarrying, and Oil and Gas Extraction",213112,Support Activities for Oil and Gas Operations
+17,22,Utilities,221111,Hydroelectric Power Generation
+18,22,Utilities,221112,Fossil Fuel Electric Power Generation
+19,22,Utilities,221113,Nuclear Electric Power Generation
+20,22,Utilities,221114,Solar Electric Power Generation
+21,22,Utilities,221115,Wind Electric Power Generation
+22,22,Utilities,221122,Electric Power Distribution
+23,22,Utilities,221210,Natural Gas Distribution
+24,22,Utilities,221310,Water Supply and Irrigation Systems
+25,23,Construction,236115,New Single-Family Housing Construction (except For-Sale Builders)
+26,23,Construction,236116,New Multifamily Housing Construction (except For-Sale Builders)
+27,23,Construction,236118,Residential Remodelers
+28,23,Construction,236210,Industrial Building Construction
+29,23,Construction,236220,Commercial and Institutional Building Construction
+30,23,Construction,237110,Water and Sewer Line and Related Structures Construction
+31,23,Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+32,23,Construction,237130,Power and Communication Line and Related Structures Construction
+33,23,Construction,237310,"Highway, Street, and Bridge Construction"
+34,23,Construction,238111,Residential Poured Foundation Contractors
+35,23,Construction,238211,Residential Electrical Contractors
+36,23,Construction,238221,Residential Plumbing and HVAC Contractors
+37,31,Manufacturing,311811,Retail Bakeries
+38,31,Manufacturing,311812,Commercial Bakeries
+39,31,Manufacturing,311920,Coffee and Tea Manufacturing
+40,31,Manufacturing,312111,Soft Drink Manufacturing
+41,31,Manufacturing,312120,Breweries
+42,32,Manufacturing,321911,Wood Window and Door Manufacturing
+43,32,Manufacturing,323111,Commercial Printing (except Screen and Books)
+44,32,Manufacturing,324110,Petroleum Refineries
+45,32,Manufacturing,325412,Pharmaceutical Preparation Manufacturing
+46,32,Manufacturing,326199,All Other Plastics Product Manufacturing
+47,32,Manufacturing,327320,Ready-Mix Concrete Manufacturing
+48,33,Manufacturing,331110,Iron and Steel Mills and Ferroalloy Manufacturing
+49,33,Manufacturing,332710,Machine Shops
+50,33,Manufacturing,333111,Farm Machinery and Equipment Manufacturing
+51,33,Manufacturing,333120,Construction Machinery Manufacturing
+52,33,Manufacturing,334111,Electronic Computer Manufacturing
+53,33,Manufacturing,334413,Semiconductor and Related Device Manufacturing
+54,33,Manufacturing,335312,Motor and Generator Manufacturing
+55,33,Manufacturing,336120,Heavy Duty Truck Manufacturing
+56,33,Manufacturing,336411,Aircraft Manufacturing
+57,33,Manufacturing,337110,Wood Kitchen Cabinet and Countertop Manufacturing
+58,33,Manufacturing,339112,Surgical and Medical Instrument Manufacturing
+59,33,Manufacturing,339920,Sporting and Athletic Goods Manufacturing
+60,33,Manufacturing,339950,Sign Manufacturing
+61,42,Wholesale Trade,423110,Automobile and Other Motor Vehicle Merchant Wholesalers
+62,42,Wholesale Trade,423120,Motor Vehicle Supplies and New Parts Merchant Wholesalers
+63,42,Wholesale Trade,423130,Tire and Tube Merchant Wholesalers
+64,42,Wholesale Trade,423210,Furniture Merchant Wholesalers
+65,42,Wholesale Trade,423310,"Lumber, Plywood, Millwork, and Wood Panel Merchant Wholesalers"
+66,42,Wholesale Trade,423320,"Brick, Stone, and Related Construction Material Merchant Wholesalers"
+67,42,Wholesale Trade,423420,Office Equipment Merchant Wholesalers
+68,42,Wholesale Trade,423430,Computer and Computer Peripheral Equipment and Software Merchant Wholesalers
+69,44,Retail Trade,444110,Home Centers
+70,44,Retail Trade,444120,Paint and Wallpaper Retailers
+71,44,Retail Trade,444140,Hardware Retailers
+72,44,Retail Trade,444180,Other Building Material Dealers
+73,44,Retail Trade,444230,Outdoor Power Equipment Retailers
+74,44,Retail Trade,444240,"Nursery, Garden Center, and Farm Supply Retailers"
+75,44,Retail Trade,445110,Supermarkets and Other Grocery Retailers (except Convenience Retailers)
+76,44,Retail Trade,445131,Convenience Retailers
+77,44,Retail Trade,445132,Vending Machine Operators
+78,44,Retail Trade,445230,Fruit and Vegetable Retailers
+79,44,Retail Trade,445240,Meat Retailers
+80,44,Retail Trade,445250,Fish and Seafood Retailers
+81,48,Transportation and Warehousing,484110,"General Freight Trucking, Local"
+82,48,Transportation and Warehousing,484121,"General Freight Trucking, Long-Distance, Truckload"
+83,48,Transportation and Warehousing,484122,"General Freight Trucking, Long-Distance, Less Than Truckload"
+84,48,Transportation and Warehousing,485310,Taxi and Ridesharing Services
+85,48,Transportation and Warehousing,485410,School and Employee Bus Transportation
+86,48,Transportation and Warehousing,486110,Pipeline Transportation of Crude Oil
+87,48,Transportation and Warehousing,488510,Freight Transportation Arrangement
+88,49,Transportation and Warehousing,492110,Couriers and Express Delivery Services
+89,49,Transportation and Warehousing,492210,Local Messengers and Local Delivery
+90,49,Transportation and Warehousing,493110,General Warehousing and Storage
+91,51,Information,513110,Newspaper Publishers
+92,51,Information,513130,Book Publishers
+93,51,Information,513210,Software Publishers
+94,51,Information,516110,Radio Broadcasting Stations
+95,51,Information,516120,Television Broadcasting Stations
+96,51,Information,516210,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers"
+97,51,Information,517111,Wired Telecommunications Carriers
+98,51,Information,517112,Wireless Telecommunications Carriers (except Satellite)
+99,51,Information,518210,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services"
+100,51,Information,519290,Web Search Portals and All Other Information Services
+101,52,Finance and Insurance,522110,Commercial Banking
+102,52,Finance and Insurance,522130,Credit Unions
+103,52,Finance and Insurance,522210,Credit Card Issuing
+104,52,Finance and Insurance,522291,Consumer Lending
+105,52,Finance and Insurance,522292,Real Estate Credit
+106,52,Finance and Insurance,522310,Mortgage and Nonmortgage Loan Brokers
+107,52,Finance and Insurance,522320,"Financial Transactions Processing, Reserve, and Clearinghouse Activities"
+108,52,Finance and Insurance,523150,Investment Banking and Securities Intermediation
+109,52,Finance and Insurance,523940,Portfolio Management and Investment Advice
+110,52,Finance and Insurance,524210,Insurance Agencies and Brokerages
+111,53,Real Estate and Rental and Leasing,531110,Lessors of Residential Buildings and Dwellings
+112,53,Real Estate and Rental and Leasing,531120,Lessors of Nonresidential Buildings (except Miniwarehouses)
+113,53,Real Estate and Rental and Leasing,531130,Lessors of Miniwarehouses and Self-Storage Units
+114,53,Real Estate and Rental and Leasing,531210,Offices of Real Estate Agents and Brokers
+115,53,Real Estate and Rental and Leasing,531311,Residential Property Managers
+116,53,Real Estate and Rental and Leasing,531312,Nonresidential Property Managers
+117,53,Real Estate and Rental and Leasing,531320,Offices of Real Estate Appraisers
+118,53,Real Estate and Rental and Leasing,532111,Passenger Car Rental
+119,54,"Professional, Scientific, and Technical Services",541110,Offices of Lawyers
+120,54,"Professional, Scientific, and Technical Services",541211,Offices of Certified Public Accountants
+121,54,"Professional, Scientific, and Technical Services",541213,Tax Preparation Services
+122,54,"Professional, Scientific, and Technical Services",541214,Payroll Services
+123,54,"Professional, Scientific, and Technical Services",541310,Architectural Services
+124,54,"Professional, Scientific, and Technical Services",541330,Engineering Services
+125,54,"Professional, Scientific, and Technical Services",541380,Testing Laboratories and Services
+126,54,"Professional, Scientific, and Technical Services",541410,Interior Design Services
+127,54,"Professional, Scientific, and Technical Services",541430,Graphic Design Services
+128,54,"Professional, Scientific, and Technical Services",541511,Custom Computer Programming Services
+129,54,"Professional, Scientific, and Technical Services",541512,Computer Systems Design Services
+130,54,"Professional, Scientific, and Technical Services",541519,Other Computer Related Services
+131,54,"Professional, Scientific, and Technical Services",541611,Administrative Management and General Management Consulting Services
+132,54,"Professional, Scientific, and Technical Services",541612,Human Resources Consulting Services
+133,54,"Professional, Scientific, and Technical Services",541613,Marketing Consulting Services
+134,54,"Professional, Scientific, and Technical Services",541620,Environmental Consulting Services
+135,54,"Professional, Scientific, and Technical Services",541714,Research and Development in Biotechnology (except Nanobiotechnology)
+136,54,"Professional, Scientific, and Technical Services",541940,Veterinary Services
+137,55,Management of Companies and Enterprises,551111,Offices of Bank Holding Companies
+138,55,Management of Companies and Enterprises,551112,Offices of Other Holding Companies
+139,55,Management of Companies and Enterprises,551114,"Corporate, Subsidiary, and Regional Managing Offices"
+140,56,Administrative and Support and Waste Management and Remediation Services,561110,Office Administrative Services
+141,56,Administrative and Support and Waste Management and Remediation Services,561210,Facilities Support Services
+142,56,Administrative and Support and Waste Management and Remediation Services,561311,Employment Placement Agencies
+143,56,Administrative and Support and Waste Management and Remediation Services,561312,Executive Search Services
+144,56,Administrative and Support and Waste Management and Remediation Services,561320,Temporary Help Services
+145,56,Administrative and Support and Waste Management and Remediation Services,561330,Professional Employer Organizations
+146,56,Administrative and Support and Waste Management and Remediation Services,561422,Telemarketing Bureaus and Other Contact Centers
+147,56,Administrative and Support and Waste Management and Remediation Services,561510,Travel Agencies
+148,56,Administrative and Support and Waste Management and Remediation Services,562111,Solid Waste Collection
+149,56,Administrative and Support and Waste Management and Remediation Services,562910,Remediation Services
+150,61,Educational Services,611110,Elementary and Secondary Schools
+151,61,Educational Services,611210,Junior Colleges
+152,61,Educational Services,611310,"Colleges, Universities, and Professional Schools"
+153,61,Educational Services,611420,Computer Training
+154,61,Educational Services,611430,Professional and Management Development Training
+155,61,Educational Services,611511,Cosmetology and Barber Schools
+156,61,Educational Services,611519,Other Technical and Trade Schools
+157,61,Educational Services,611620,Sports and Recreation Instruction
+158,61,Educational Services,611691,Exam Preparation and Tutoring
+159,62,Health Care and Social Assistance,621111,Offices of Physicians (except Mental Health Specialists)
+160,62,Health Care and Social Assistance,621210,Offices of Dentists
+161,62,Health Care and Social Assistance,621310,Offices of Chiropractors
+162,62,Health Care and Social Assistance,621330,Offices of Mental Health Practitioners (except Physicians)
+163,62,Health Care and Social Assistance,621340,"Offices of Physical, Occupational and Speech Therapists, and Audiologists"
+164,62,Health Care and Social Assistance,621420,Outpatient Mental Health and Substance Abuse Centers
+165,62,Health Care and Social Assistance,621511,Medical Laboratories
+166,62,Health Care and Social Assistance,621512,Diagnostic Imaging Centers
+167,62,Health Care and Social Assistance,621610,Home Health Care Services
+168,62,Health Care and Social Assistance,621910,Ambulance Services
+169,62,Health Care and Social Assistance,622110,General Medical and Surgical Hospitals
+170,62,Health Care and Social Assistance,623110,Nursing Care Facilities (Skilled Nursing Facilities)
+171,62,Health Care and Social Assistance,624120,Services for the Elderly and Persons with Disabilities
+172,62,Health Care and Social Assistance,624410,Child Care Services
+173,71,"Arts, Entertainment, and Recreation",711110,Theater Companies and Dinner Theaters
+174,71,"Arts, Entertainment, and Recreation",711130,Musical Groups and Artists
+175,71,"Arts, Entertainment, and Recreation",711211,Sports Teams and Clubs
+176,71,"Arts, Entertainment, and Recreation",711410,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures"
+177,71,"Arts, Entertainment, and Recreation",711510,"Independent Artists, Writers, and Performers"
+178,71,"Arts, Entertainment, and Recreation",712110,Museums
+179,71,"Arts, Entertainment, and Recreation",713110,Amusement and Theme Parks
+180,71,"Arts, Entertainment, and Recreation",713940,Fitness and Recreational Sports Centers
+181,72,Accommodation and Food Services,721110,Hotels (except Casino Hotels) and Motels
+182,72,Accommodation and Food Services,721191,Bed-and-Breakfast Inns
+183,72,Accommodation and Food Services,721211,RV (Recreational Vehicle) Parks and Campgrounds
+184,72,Accommodation and Food Services,722310,Food Service Contractors
+185,72,Accommodation and Food Services,722320,Caterers
+186,72,Accommodation and Food Services,722330,Mobile Food Services
+187,72,Accommodation and Food Services,722511,Full-Service Restaurants
+188,72,Accommodation and Food Services,722513,Limited-Service Restaurants
+189,81,Other Services (except Public Administration),811111,General Automotive Repair
+190,81,Other Services (except Public Administration),811114,Specialized Automotive Repair
+191,81,Other Services (except Public Administration),811121,"Automotive Body, Paint, and Interior Repair and Maintenance"
+192,81,Other Services (except Public Administration),811122,Automotive Glass Replacement Shops
+193,81,Other Services (except Public Administration),811191,Automotive Oil Change and Lubrication Shops
+194,81,Other Services (except Public Administration),811192,Car Washes
+195,81,Other Services (except Public Administration),812111,Barber Shops
+196,81,Other Services (except Public Administration),812112,Beauty Salons
+197,92,Public Administration,921110,Executive Offices
+198,92,Public Administration,922110,Courts
+199,92,Public Administration,922120,Police Protection
+200,92,Public Administration,922160,Fire Protection

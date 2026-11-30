@@ -1,16 +1,18 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { useTheme } from "next-themes";
 
+type State = { status: "loading" } | { status: "ready"; svg: string } | { status: "error" };
+
 export function Mermaid({ chart }: { chart: string }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const id = useId().replace(/:/g, "");
+  const id = useId().replace(/[^a-zA-Z0-9]/g, "");
   const { resolvedTheme } = useTheme();
-  const [svg, setSvg] = useState<string | null>(null);
+  const [state, setState] = useState<State>({ status: "loading" });
 
   useEffect(() => {
     let cancelled = false;
+    const renderId = `mermaid-${id}`;
 
     import("mermaid").then(async (mod) => {
       const mermaid = mod.default;
@@ -21,10 +23,12 @@ export function Mermaid({ chart }: { chart: string }) {
         fontFamily: "var(--font-mono)",
       });
       try {
-        const { svg: rendered } = await mermaid.render(`mermaid-${id}`, chart);
-        if (!cancelled) setSvg(rendered);
+        const { svg } = await mermaid.render(renderId, chart);
+        if (!cancelled) setState({ status: "ready", svg });
       } catch {
-        if (!cancelled) setSvg(null);
+        // mermaid leaves its temporary error container in <body> on failure
+        document.getElementById(`d${renderId}`)?.remove();
+        if (!cancelled) setState({ status: "error" });
       }
     });
 
@@ -33,21 +37,34 @@ export function Mermaid({ chart }: { chart: string }) {
     };
   }, [chart, id, resolvedTheme]);
 
-  if (!svg) {
+  if (state.status === "ready") {
     return (
       <div
-        ref={ref}
-        className="my-6 flex min-h-32 items-center justify-center rounded-2xl border border-border bg-card p-6 font-mono text-xs text-muted"
+        className="my-6 overflow-x-auto rounded-2xl border border-border bg-card p-6 [&_svg]:mx-auto"
+        data-mermaid="ready"
+        dangerouslySetInnerHTML={{ __html: state.svg }}
+      />
+    );
+  }
+
+  if (state.status === "error") {
+    // Show the diagram source rather than a broken or empty box.
+    return (
+      <pre
+        className="my-6 overflow-x-auto rounded-2xl border border-border bg-card p-4 text-xs text-muted"
+        data-mermaid="error"
       >
-        Rendering diagram…
-      </div>
+        {chart}
+      </pre>
     );
   }
 
   return (
     <div
-      className="my-6 overflow-x-auto rounded-2xl border border-border bg-card p-6 [&_svg]:mx-auto"
-      dangerouslySetInnerHTML={{ __html: svg }}
-    />
+      className="my-6 flex min-h-32 items-center justify-center rounded-2xl border border-border bg-card p-6 font-mono text-xs text-muted"
+      data-mermaid="loading"
+    >
+      Rendering diagram…
+    </div>
   );
 }

@@ -1,0 +1,53 @@
+{
+  "$comment": "Umbrella skill categories used to group projects. Every name is an exact skill from upwork-skills.md. Each project lists 1-3 of these in `skillAreas` (most important first).",
+  "skillAreas": [
+    {
+      "name": "AI Agent Development",
+      "description": "Autonomous and tool-using agents, multi-agent orchestration, agentic workflows that take actions in real systems."
+    },
+    {
+      "name": "Retrieval Augmented Generation",
+      "description": "Grounding LLM answers in a knowledge base: chunking, embeddings, vector and hybrid search, re-ranking, citations."
+    },
+    {
+      "name": "Conversational AI",
+      "description": "Text chat assistants and copilots that hold a multi-turn conversation with users."
+    },
+    {
+      "name": "AI Voice Agent Development",
+      "description": "Real-time phone and voice agents: speech-to-text, text-to-speech, telephony, turn-taking."
+    },
+    {
+      "name": "Natural Language Processing",
+      "description": "Document AI, extraction, classification, transcription analysis, summarization of text and speech."
+    },
+    {
+      "name": "Computer Vision",
+      "description": "Detection, segmentation, tracking, 3D reconstruction and visual inspection from images or video."
+    },
+    {
+      "name": "Generative AI",
+      "description": "Generative media as the core product: image, video, music, voice, avatar or full-content generation."
+    },
+    {
+      "name": "Machine Learning",
+      "description": "Predictive models, forecasting, anomaly detection, recommendation and scoring models."
+    },
+    {
+      "name": "Data Engineering",
+      "description": "Data pipelines, streaming, ETL, warehouses, geospatial or time-series data platforms."
+    },
+    {
+      "name": "MLOps",
+      "description": "Model serving, GPU infrastructure, evaluation pipelines, monitoring and deployment of ML in production."
+    },
+    {
+      "name": "Full-Stack Development",
+      "description": "End-to-end product engineering: web apps, APIs, databases, integrations and cloud deployment."
+    },
+    {
+      "name": "Mobile App Development",
+      "description": "Native or cross-platform iOS and Android applications."
+    }
+  ]
+}

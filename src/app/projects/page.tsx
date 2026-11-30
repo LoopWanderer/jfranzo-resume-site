@@ -1,27 +1,33 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { SectionHeading } from "@/components/section-heading";
-import { ProjectCard } from "@/components/project-card";
-import { getAllProjects } from "@/lib/projects";
+import { ProjectExplorer, ProjectGroups } from "@/components/project-explorer";
+import { getAllProjects, toSummary } from "@/lib/projects";
 
 export const metadata: Metadata = {
   title: "Projects",
-  description: "Case studies from production Generative AI, Agentic AI, and Computer Vision systems.",
+  description:
+    "Case studies from production Generative AI, Agentic AI, Voice AI and Computer Vision systems, grouped by industry.",
 };
 
 export default function ProjectsPage() {
-  const projects = getAllProjects();
+  const projects = getAllProjects().map(toSummary);
+  const sectorCount = new Set(projects.flatMap((p) => p.sectors.map((s) => s.code))).size;
 
   return (
     <div className="mx-auto max-w-6xl px-6 py-20">
       <SectionHeading
         eyebrow="Case Studies"
         title="Selected projects"
-        description="Problem, architecture, and measured impact — not just a tech-stack list."
+        description={`${projects.length} production AI systems across ${sectorCount} industries.`}
       />
-      <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {projects.map((project) => (
-          <ProjectCard key={project.slug} project={project} />
-        ))}
+      <div className="mt-12">
+        {/* useSearchParams needs a Suspense boundary; the fallback is the same
+            grouped list rendered on the server, so the page has content without
+            JavaScript and doesn't shift on hydration. */}
+        <Suspense fallback={<ProjectGroups projects={projects} />}>
+          <ProjectExplorer projects={projects} />
+        </Suspense>
       </div>
     </div>
   );
