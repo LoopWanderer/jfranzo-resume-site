@@ -63,9 +63,7 @@ skills:
 
 ## Overview
 
-ROAM-AI is an Oklahoma City company that builds an industrial AI operations platform for oil and gas operators, the ROAM-AI Technology Platform. It helps operators monitor production assets, understand electric submersible pump (ESP) behavior, identify operational risks and improve production. Each customer runs its own deployment in its own AWS account, so its data and its private AI stay inside its own cloud.
-
-The platform ingests data from field equipment and existing industrial systems, organizes it into a consistent asset model, applies machine learning, engineering calculations and constrained optimization, and presents the results through dashboards, recommendations, alerts and an AI engineering assistant, the Virtual Engineer.
+ROAM-AI builds an industrial AI operations platform for oil and gas operators. It helps them monitor production assets, understand electric submersible pump (ESP) behavior, identify operational risks and improve production, with each customer's deployment and private AI running in its own AWS account.
 
 > **The central idea:** AI can analyze and recommend, but deterministic local control systems retain authority over physical equipment.
 

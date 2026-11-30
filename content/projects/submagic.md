@@ -63,9 +63,7 @@ skills:
 
 ## Overview
 
-Submagic is an AI-powered video editing platform that turns raw talking-head videos, podcasts, interviews, webinars and tutorials into polished short-form content for TikTok, Instagram Reels, YouTube Shorts, LinkedIn and X. A creator uploads a video and gets back an edited version with captions, cuts, B-roll, hooks, zooms, audio cleanup, branding and social-ready formatting. For longer videos, Magic Clips finds strong standalone moments, ranks them and turns each one into an editable vertical clip.
-
-The product combines speech recognition, LLM-based content understanding, computer vision, media processing and deterministic video rendering. Every AI feature writes structured editing instructions ("insert B-roll between 18.2 and 22.5 seconds", "add a zoom at 31.4 seconds") into a versioned timeline instead of changing the video directly, so every AI-generated edit stays editable, reversible and reproducible.
+Submagic is an AI-powered video editing platform that turns talking-head videos, podcasts and webinars into short-form content for TikTok, Instagram Reels, YouTube Shorts and LinkedIn. AI adds captions, cuts, B-roll, hooks and zooms as structured edits in a versioned timeline, so every edit stays editable and reversible.
 
 > **The central idea:** AI decides what to change, the timeline stores those decisions, and the rendering engine deterministically produces the final video.
 

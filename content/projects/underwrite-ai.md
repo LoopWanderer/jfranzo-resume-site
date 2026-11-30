@@ -63,9 +63,7 @@ skills:
 
 ## Overview
 
-Underwrite.ai builds custom machine-learning credit-risk models for lenders from their own loan history and returns explainable credit decisions through an API, with plans for SMB, consumer and mortgage lenders. This case study covers the consumer-lending decision flow: how an installment-loan application moves from intake and data collection to a risk score, a policy decision, human review and outcome monitoring.
-
-An application arrives through the API or the lender workspace. The platform collects authorized bureau and Plaid data, extracts facts from supporting documents, builds a versioned feature vector and scores it with a calibrated gradient-boosted model. A deterministic policy engine turns the score and the verified facts into approve, refer, decline or incomplete, and underwriters review the evidence, risk drivers and conditions in the workspace.
+Underwrite.ai builds custom machine-learning credit-risk models for lenders from their own loan history and returns explainable credit decisions through an API. This case study covers the consumer-lending flow, from application intake and data collection to a risk score, a policy decision, human review and outcome monitoring.
 
 > **The central idea:** machine learning predicts risk, a deterministic policy engine makes the configured lending decision, and the LLM helps extract and explain evidence. Generative AI is not allowed to independently approve, decline or price a loan.
 

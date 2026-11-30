@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-Medical Chat is an AI clinical assistant made by Chat Data for healthcare professionals. It helps clinicians research medical questions, analyze patient cases, build differential diagnoses, interpret labs, documents, ECGs and chest X-rays, generate structured medical reports, and compare several models side by side.
-
-Instead of relying only on what an LLM remembers from training, the platform retrieves relevant guidelines, research, drug information and organization-specific clinical content before it answers, and links every clinical statement to its supporting evidence. Cloud tenants use GPT-5, Claude Sonnet 4.5 and Gemini 2.5 through each provider's API under a Business Associate Agreement (BAA); organizations whose policies keep PHI away from every third-party model API use a fully self-hosted profile instead.
+Medical Chat is an AI clinical assistant made by Chat Data for healthcare professionals. It helps clinicians research medical questions, analyze patient cases and interpret labs, ECGs and chest X-rays, retrieving guidelines and research before it answers and linking every clinical statement to its supporting evidence.
 
 > **The central idea:** The LLM handles reasoning and language, while trusted medical systems remain the source of medical knowledge.
 

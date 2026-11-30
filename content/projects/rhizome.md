@@ -60,9 +60,7 @@ skills:
 
 ## Overview
 
-Rhizome builds Aspen, an AI-powered grid intelligence platform that helps electric utilities understand how extreme weather and long-term climate change can affect their infrastructure, and decide where resilience investments will have the greatest impact. Three products run on Aspen: Climate Vulnerability Assessment (gridCAVA), Resilience Investment Planning (gridADAPT) and Wildfire Risk Mitigation (gridFIRM). They serve utility planners, distribution engineers, GIS analysts, climate-risk analysts, asset managers, finance teams and executives.
-
-The platform ingests utility infrastructure, asset and outage data, standardizes it into a consistent utility data model, and enriches every asset with historical weather, future climate projections, terrain and vegetation. Machine learning estimates asset failure probability, a network engine connects those predictions to customer consequences, and an optimizer selects investment portfolios against budgets, risk, reliability and community impact. Rhizome is a decision-support system: it gives engineers evidence they can inspect, and does not replace engineering approval.
+Rhizome builds Aspen, an AI-powered grid intelligence platform that helps electric utilities understand how extreme weather and climate change can affect their infrastructure. Machine learning estimates asset failure probability, a network engine connects it to customer consequences, and an optimizer selects resilience investment portfolios.
 
 > **The central idea:** turn disconnected infrastructure and environmental data into explainable, actionable investment decisions.
 

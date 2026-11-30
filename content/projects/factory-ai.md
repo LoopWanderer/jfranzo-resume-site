@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-Factory AI is a multi-tenant industrial reliability platform for manufacturers. It connects equipment telemetry, predictive analytics, AI-assisted maintenance knowledge and day-to-day maintenance execution in one system, helping plants move from reactive maintenance — repairing equipment after it fails — to a proactive model: monitor condition, identify abnormal behavior, investigate causes, plan the intervention, execute the work and feed the result back.
-
-The platform has two connected products. **Predict** covers industrial data ingestion, equipment health monitoring, signal analysis, anomaly detection and AI-assisted diagnosis. **Prevent** is a CMMS covering assets, reliability strategies, procedures, work orders, technician workflows, inventory and maintenance analytics. Both share one asset registry, so a prediction connects directly to the maintenance record.
+Factory AI is a multi-tenant industrial reliability platform for manufacturers. It connects equipment telemetry, predictive analytics and AI-assisted maintenance knowledge with day-to-day maintenance work, helping plants move from reactive to proactive maintenance: monitor condition, identify abnormal behavior, plan the intervention and feed the result back.
 
 > **The central idea:** an alert starts a workflow. It becomes evidence for a human decision, a maintenance action and eventually a verified outcome that improves future analysis.
 

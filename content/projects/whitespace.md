@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-Whitespace is an AI-powered operations platform for wholesale distributors. It connects to the systems a distributor already uses (ERP, accounting software, email inboxes and order channels) and turns fragmented operational data into a shared, structured view of the business. Instead of replacing the ERP, it works alongside it: the ERP stays the authoritative system for transactions, and Whitespace adds an intelligence and automation layer around them.
-
-On top of that foundation, specialized AI agents help teams see what is happening, decide what needs attention and complete repetitive work: replenishment, order entry, customer service, supplier follow-up, invoice matching and business questions. Agents use controlled tools to retrieve records, run calculations and prepare recommendations, and they request approval for anything consequential.
+Whitespace is an AI-powered operations platform for wholesale distributors. It works alongside the ERP and email inboxes, turning fragmented operational data into a structured view of the business, and its AI agents handle replenishment, order entry, customer service, supplier follow-up and invoice matching, requesting approval for anything consequential.
 
 > **The central idea:** the agent proposes, business rules validate, an authorized user approves, and the execution service commits and verifies.
 

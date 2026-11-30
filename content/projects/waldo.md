@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-Waldo is an AI-powered market intelligence platform for marketing, strategy, research and agency teams. It helps them understand what is happening across brands, rival brands, audiences, advertising, social conversations and market trends, through four products: Strategize (the Strategy Agent), Pitch, Monitor and Build (a REST API and MCP server).
-
-Instead of relying on manual research across dozens of websites and social platforms, Waldo continuously collects and structures public market data, analyzes it with specialized AI workflows, and turns it into evidence-backed strategic insights. A question runs through a full pipeline rather than a single LLM call: collection, normalization, multimodal enrichment, semantic analysis, historical intelligence, specialized agents, evidence validation and recommendations.
+Waldo is an AI-powered market intelligence platform for marketing, strategy, research and agency teams. It continuously collects and structures public market data across brands, audiences, advertising and social conversations, and turns it into evidence-backed insights through Strategize, Pitch, Monitor and Build (a REST API and MCP server).
 
 > **The central idea:** Waldo is a data and intelligence platform first, with conversational AI built on top.
 

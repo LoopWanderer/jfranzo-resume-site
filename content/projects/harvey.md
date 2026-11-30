@@ -64,9 +64,7 @@ order: 1
 
 ## Overview
 
-Harvey is an enterprise legal AI platform that helps law firms and in-house legal teams research, review, analyze and draft legal work while keeping source documents, citations, permissions and human review at the center. Lawyers organize work by matter in Spaces, upload or sync thousands of documents into Vault, review contracts against firm playbooks, ask the same questions across thousands of documents in Review Tables, research the law and hand multi-step work to agents.
-
-Under the product, requests are handled by models and agents rather than a single chatbot call. The Assistant agent plans several searches, retrieves and reranks clauses, checks whether the evidence is complete and only then writes an answer with the model the Model Gateway selects, citing the exact document, page, clause and passage. The backend is Python (FastAPI on PostgreSQL), agents run on the OpenAI Agents SDK, long-running work runs on Harvey's internal Job Framework, and the platform runs on Microsoft Azure.
+Harvey is an enterprise legal AI platform that helps law firms and in-house legal teams research, review, analyze and draft legal work. Requests are handled by models and agents rather than a single chatbot call, and answers cite the exact document, page, clause and passage.
 
 > **The central idea:** the LLM decides what needs to happen; traditional software handles permissions, document edits, tracked changes, database writes and approvals for outbound actions.
 

@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-Loopr AI is an AI-powered quality intelligence system that moves manufacturers beyond paper checklists and disconnected inspection tools. Loopr Inspect digitizes inspections, and Loopr AI Inspect automates visual checks at the station. It serves operators, inspectors, quality engineers, production supervisors, plant managers and ML engineers.
-
-Operators run guided inspections, cameras capture product evidence, AI models identify defects or verify assemblies, and quality teams investigate trends across stations, production lines and plants. Each inspection follows the same lifecycle: identify the part, load the approved inspection plan, capture images, run computer vision at the edge, apply inspection rules, send uncertain results to human review, store traceable evidence and feed quality analytics and corrective action.
+Loopr AI is an AI-powered quality intelligence system for manufacturers. Cameras capture product evidence at the station, computer vision runs at the edge to identify defects or verify assemblies, uncertain results go to human review, and quality teams investigate trends across lines and plants.
 
 > **The central idea:** turn factory inspection data into consistent, traceable and actionable quality intelligence, from the camera on the production line to the decisions made by quality and operations teams.
 

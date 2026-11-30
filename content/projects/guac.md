@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-Guac is an AI-powered grocery operations platform that connects demand forecasting, inventory intelligence, replenishment, distribution planning and fresh-food production in one system. It serves the teams across the grocery supply chain: store associates and managers, distribution-center buyers, allocation and commissary planners, recipe managers, HQ teams and tenant administrators.
-
-The platform runs a simple operating loop. It collects and normalizes sales, inventory, supplier, recipe and external data; forecasts demand at store, SKU and time-interval level; calculates replenishment, purchasing, allocation and production recommendations; helps teams execute through role-specific apps and an AI copilot; and learns from actual sales, receipts, counts, waste and employee corrections.
+Guac is an AI-powered grocery operations platform that connects demand forecasting, inventory intelligence, replenishment, distribution planning and fresh-food production in one system. It forecasts demand at store, SKU and time-interval level, turns forecasts into purchasing and production recommendations, and learns from actual sales, waste and employee corrections.
 
 > **The central idea:** AI produces predictions, optimization services turn those predictions into feasible decisions, and the applications connect those decisions to day-to-day work.
 

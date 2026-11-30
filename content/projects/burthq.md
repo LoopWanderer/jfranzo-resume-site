@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-BurtHQ is an AI-powered operations platform for freight brokers and logistics teams. It automates repetitive work across the shipment lifecycle by connecting email, transportation management systems (TMS), tracking providers, rate and capacity sources, documents, phone workflows and web portals. The work described here covers broker-side operations; carrier-side workflows are outside its scope.
-
-Instead of asking teams to replace the systems they already use, BurtHQ works as an automation layer on top of them. It receives operational events, understands the shipment context, follows customer-specific procedures, performs authorized actions and escalates exceptions to people. It combines a visual workflow builder, specialized AI agents, durable workflow orchestration, integrations, document intelligence and a human-review interface.
+BurtHQ is an AI-powered operations platform for freight brokers and logistics teams. Instead of replacing their systems, it works as an automation layer on top of email, TMS, tracking providers, documents, phone workflows and web portals, and escalates exceptions to people.
 
 > **The central idea:** AI interprets and recommends. Deterministic rules validate. Authorized tools execute. Humans control sensitive decisions.
 

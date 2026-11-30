@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-PeopleBot (public name: PeopleBotApp) is an AI-powered HR assistant for small and mid-size companies. It covers two jobs that usually sit with the same small HR team: hiring (writing job descriptions, screening resumes, matching candidates to requirements, coordinating interviews and preparing recommendations) and answering employee questions about the company's own HR policies, any time, with sources.
-
-It is a multi-tenant SaaS product built from five modules: Talent Copilot, Match Scoring, Recruitment Automation, the Talentra AI Hiring Agent and the Policy Hub, with an Analytics Dashboard across all of them. The core is one Rails 8 application on PostgreSQL, with hosted models on Amazon Bedrock and one small Python service for live interview sessions.
+PeopleBot is an AI-powered HR assistant for small and mid-size companies. It covers two jobs that usually sit with the same small HR team: hiring, from job descriptions and resume screening to interviews, and answering employee questions about the company's own HR policies, with sources.
 
 > **The central idea:** the AI prepares, explains and drafts; people decide.
 

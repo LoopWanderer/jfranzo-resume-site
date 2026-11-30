@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-YouLearn is an AI tutor that learns from a student's own course materials. A student uploads lecture slides, a PDF chapter, a YouTube lecture, a web article or a recording of a class, and YouLearn turns it into a personal study system: a tutor that answers with references to the material, summaries and notes, quizzes and practice exams, spaced-repetition flashcards, audio podcasts and a learning path toward the exam. It runs on the web and in native iOS and Android apps, with Free, Pro and Team plans.
-
-The product runs a simple learning loop. The student collects materials in a learning space for a course; YouLearn parses, transcribes and indexes them, keeping the page, slide and timestamp of every passage; the tutor explains by text or voice; quizzes, exams and flashcards test the student on the same material; and spaced repetition and learning paths decide what to review next.
+YouLearn is an AI tutor that learns from a student's own course materials. A student uploads slides, PDFs, YouTube lectures or class recordings, and YouLearn turns them into a personal study system: a tutor that answers with references to the material, summaries, quizzes, practice exams, flashcards and audio podcasts.
 
 > **The central idea:** every answer is grounded in the student's own material, and every study tool is generated from it.
 

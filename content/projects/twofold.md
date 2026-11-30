@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-Twofold is an AI-assisted clinical documentation platform: a multi-tenant healthcare SaaS for physicians, therapists, behavioral-health professionals and clinical teams. A clinician records a live consultation, uploads a recording, dictates a summary or types rough notes, and Twofold turns it into an editable clinical document using the selected template and relevant patient context.
-
-Under the hood, speech recognition, speaker attribution, clinical fact extraction, context assembly and template-aware note generation run as separate stages, and every fact keeps its link back to the transcript. The clinician reviews the transcript and the note section by section, edits it or asks the AI assistant to propose changes, approves it, and copies it into the EHR. AI creates the draft; the clinician stays responsible for the record.
+Twofold is an AI-assisted clinical documentation platform for physicians, therapists and behavioral-health teams. A clinician records a consultation, dictates a summary or types rough notes, and Twofold turns it into an editable clinical note, which the clinician reviews and approves before copying it into the EHR.
 
 > **The central idea:** automate documentation work, not clinical responsibility.
 

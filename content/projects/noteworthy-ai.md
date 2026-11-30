@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-Noteworthy Inspect is Noteworthy AI's end-to-end infrastructure intelligence platform for electric utilities: investor-owned and municipal utilities, rural electric cooperatives, utility contractors and inspection providers. It turns routine utility fleet journeys into structured, searchable and actionable information about distribution networks, so utilities can inventory assets, identify visible defects, monitor infrastructure condition and prioritize maintenance.
-
-Stereo cameras, positioning sensors and an edge computer on an existing utility vehicle capture synchronized images while it follows normal routes. The edge computer runs initial computer vision and buffers data when offline. Cloud pipelines then detect assets, classify components, find visible defects, extract text and calculate spatial measurements, and attach every finding to a persistent asset record on a map. Reviewers validate important findings, and approved data flows to GIS and work-management systems.
+Noteworthy Inspect is Noteworthy AI's infrastructure intelligence platform for electric utilities. Stereo cameras and an edge computer on existing utility vehicles capture images on normal routes, and cloud pipelines detect assets, find visible defects and attach every finding to a persistent asset record on a map.
 
 > **The central idea:** AI output is never an isolated prediction; it is traceable evidence that can be understood, reviewed, and used in an operational decision.
 

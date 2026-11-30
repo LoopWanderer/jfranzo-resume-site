@@ -63,9 +63,7 @@ skills:
 
 ## Overview
 
-CollovAI is an AI-powered real estate visualization and spatial design platform that turns ordinary property photos into staged, edited and presentation-ready images. It helps real estate teams, interior designers, property marketers and agencies stage empty rooms, remove existing furniture, change materials, improve listing photos, generate twilight scenes, edit rooms through natural language and keep designs consistent across multiple camera angles.
-
-Instead of treating a room photo as a simple image-generation prompt, CollovAI first understands the scene: furniture, walls, floors, architectural boundaries, depth, perspective, materials and spatial relationships. Its core loop is perceive → represent → plan → edit → validate → update, which lets the platform preserve the actual property while changing only what the user asks for.
+CollovAI is an AI-powered real estate visualization and spatial design platform for real estate teams, interior designers and property marketers. It stages empty rooms, removes furniture, changes materials and edits rooms through natural language, while preserving the actual property and keeping designs consistent across camera angles.
 
 > **The central idea:** understand the room first, plan the change second, and generate only after the system knows what must remain unchanged.
 

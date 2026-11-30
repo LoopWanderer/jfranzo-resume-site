@@ -63,9 +63,7 @@ order: 6
 
 ## Overview
 
-Wilson by Cartage is an AI logistics agent that quotes, books, tracks and pays for freight. It is built for manufacturers and distributors that ship full truckload (FTL), less-than-truckload (LTL) and drayage freight, and it also schedules parcel pickups through the shipper's own FedEx and UPS accounts.
-
-Wilson works like a member of the shipping team. It has its own email address on the shipper's domain and its own phone number, and shippers send it orders and questions by email, text, phone, Teams, Slack or WhatsApp. It runs one operating loop: take in the work, get the truck, watch the load, close the paperwork, pay and report, and learn from the team's corrections. Wilson starts with assisted execution, where it proposes and people approve; as confidence grows, more work runs automatically inside the rules the shipper sets.
+Wilson by Cartage is an AI logistics agent that quotes, books, tracks and pays for freight for manufacturers and distributors. It works like a member of the shipping team, with its own email address and phone number, and takes orders by email, text, phone, Teams, Slack or WhatsApp.
 
 > **The central idea:** agents propose; the core decides and executes. A model can be wrong about a rate or a carrier, but it cannot book a load above the limit, pay an invoice with a mismatched line or contact a blocked carrier.
 

@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-Pam is an AI workforce for car dealerships: AI agents that answer calls and texts in English and Spanish, book service appointments, qualify sales calls, run outbound campaigns and hand complex conversations to staff with full context. It has three products: the Receptionist Agent for inbound calls and texts (24/7, including after-hours and overflow), the Outbound Marketing Agent for recall, reminder, declined-service and retention campaigns, and Pam Console, the staff dashboard.
-
-The system combines real-time conversational AI with deterministic business workflows. A streaming voice pipeline understands the caller, an LLM agent decides what happens next, and backend services check and execute every dealership action through the dealership's own scheduler, DMS or CRM.
+Pam is an AI workforce for car dealerships: AI agents that answer calls and texts in English and Spanish, book service appointments, qualify sales calls, run outbound campaigns and hand complex conversations to staff with full context.
 
 > **The central idea:** the AI decides what happens next, but deterministic backend services perform critical dealership actions. The LLM never directly modifies dealership systems.
 

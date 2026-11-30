@@ -66,9 +66,7 @@ order: 5
 
 ## Overview
 
-Argil (argil.ai) is a Paris-based AI video startup. It went through Y Combinator and raised €4.9M in pre-seed and seed funding, with the seed round led by EQT Ventures. Argil turns an idea, a script or an article into an edited video for creators, marketers, brands and teams. Instead of writing a script, recording a presenter, finding B-roll, adding captions, editing and exporting, users describe what they want and Argil's Director agent writes, shoots, cuts and mixes the video.
-
-The platform combines AI agents, digital avatars, voice synthesis, image and video generation, automated editing and cloud rendering in one workflow. Every shot, line, caption and cut stays editable: the video is stored as structured project data (workspace, project, scene, shot, layers), so the AI can change one part of a video without destroying the rest.
+Argil (argil.ai) is a Paris-based AI video startup that went through Y Combinator. It turns an idea, a script or an article into an edited video: users describe what they want, and Argil's Director agent writes, shoots, cuts and mixes the video, with every shot still editable.
 
 > **The central idea:** separate creative reasoning from AI generation from video rendering, so AI-generated media behaves like normal editable project data instead of becoming an opaque final video.
 

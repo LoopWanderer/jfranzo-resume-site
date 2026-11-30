@@ -64,9 +64,7 @@ order: 3
 
 ## Overview
 
-Certus is a multi-tenant voice-AI platform for restaurants. Its AI phone agent answers inbound calls and menu questions, takes pickup and delivery orders, takes card payments, books OpenTable reservations, captures catering inquiries and sends orders to the restaurant's POS. It is designed for independent restaurants, multi-location groups, takeout restaurants, cafés and other food-service businesses that receive orders and inquiries by telephone.
-
-Behind the agent are real-time speech processing, LLM tool calling, deterministic transaction services, POS, delivery-marketplace, reservation and payment integrations, a Vue 3 + Nuxt operations dashboard and a Flutter kitchen-display and manager app. The platform does not treat a fluent AI response as proof that a task is complete: an order is only reported as accepted after the POS confirms it, and a reservation only after OpenTable confirms it.
+Certus is a multi-tenant voice-AI platform for restaurants. Its AI phone agent answers calls and menu questions, takes pickup and delivery orders and card payments, and books OpenTable reservations. An order is only reported as accepted after the restaurant's POS confirms it.
 
 > **The central idea:** the AI interprets an informal spoken request, but every consequential action is validated by backend services and confirmed by the connected provider.
 

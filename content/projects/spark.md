@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-Spark is a multi-model AI platform for event planners, marketers, venues and destination teams. It combines AI chat, more than 150 ready-made event tasks (as listed on sparkit.ai), a no-code Agent Studio and private knowledge bases. Spark is built by Gevme, a Singapore-based event technology company, in partnership with PCMA (Professional Convention Management Association).
-
-Event teams use Spark to draft agendas, speaker bios, session descriptions, emails and press releases in their own brand voice, to turn session recordings into blog posts, and to research topics, speakers and venues. Users upload their own knowledge, choose among multiple AI models, run tasks by filling structured fields, or build multi-step agents where the output of one step becomes the input of the next. Generated content is saved, versioned, edited and exported rather than lost in a chat.
+Spark is a multi-model AI platform for event planners, marketers, venues and destination teams, built by Gevme in partnership with PCMA. It combines AI chat, more than 150 ready-made event tasks, a no-code Agent Studio and private knowledge bases for drafting event content in each team's own brand voice.
 
 > **The central idea:** treat AI interactions as structured workflows connected to projects, knowledge, files, users and organizations, rather than an LLM API wrapped in a chat interface.
 

@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-Storyboarder is an AI-powered pre-production platform, run by The FilmAI GmbH in Dortmund, Germany. It turns an idea, screenplay or shot list into structured scenes, cinematic shot plans, consistent storyboard images, animated sequences and production-ready assets. It is built for film, advertising, animation and video pre-production: instead of separately writing shot lists, creating character references, drawing frames, keeping continuity, building animatics and preparing pitch materials, creators manage the whole workflow in one system.
-
-The flow runs from screenplay to scene analysis, character and location extraction, shot planning, AI storyboards, image editing, AI video, an animatic timeline and production export. Underneath, a persistent project layer tracks characters, locations, props, camera and continuity across scenes. AI models act as specialized rendering and reasoning engines around that project state, so the image, video and language models can be replaced without rebuilding the workflow.
+Storyboarder is an AI-powered pre-production platform for film, advertising and animation, run by The FilmAI GmbH in Dortmund, Germany. It turns an idea, screenplay or shot list into scenes, shot plans, consistent storyboard images, animated sequences and production-ready assets in one workflow.
 
 > **The central idea:** project state, rather than an individual prompt, is the source of truth.
 

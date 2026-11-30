@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-Cooklist is an AI-powered grocery commerce platform that turns everyday shopping intentions into personalized, retailer-ready baskets. Instead of searching one keyword at a time, a shopper can ask: "Plan a dairy-free dinner for four people. It should take less than 45 minutes and cost no more than $30." Cooklist runs as a shopper app for households and as an AI shopping assistant embedded in grocers' own ecommerce websites.
-
-Cooklist interprets the request, discovers relevant recipes and products, checks store-specific availability and pricing, recommends substitutions and prepares a basket. Once the shopper approves it, the platform sends the items to the retailer's cart, or hands off an add-to-cart list where the retailer has no cart integration. A shared platform powers both experiences, so product knowledge, AI workflows, retailer integrations and recommendation logic are not duplicated.
+Cooklist is an AI-powered grocery commerce platform that turns everyday shopping intentions, like a dairy-free dinner for four for no more than $30, into personalized, retailer-ready baskets. It runs as a shopper app and as an AI shopping assistant embedded in grocers' own ecommerce websites.
 
 > **The central idea:** the AI may propose a product or action; the platform validates it against structured data and business rules; the retailer confirms the final commerce state.
 

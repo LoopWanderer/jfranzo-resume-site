@@ -60,9 +60,7 @@ skills:
 
 ## Overview
 
-VetRec is an AI-powered workspace for veterinary practices, animal hospitals and multi-location veterinary groups, built by a Y Combinator (S23) company. It helps veterinary teams document consultations, understand patient histories, manage clinical information and automate selected administrative work. Its product areas include the AI Scribe, the clinical workspace, Records Recap, the DAVID assistant, an AI Receptionist and website widgets.
-
-The workflow is: capture clinical information, understand it with AI, organize it into structured records, let a veterinarian review it, and synchronize approved information with the practice's existing Practice Management Information System (PIMS). VetRec does not try to replace the PIMS or make autonomous medical decisions; AI is embedded in the steps where veterinary teams already work.
+VetRec is an AI-powered workspace for veterinary practices and animal hospitals, built by a Y Combinator (S23) company. It helps teams document consultations with the AI Scribe, understand patient histories with Records Recap and automate selected administrative work, with approved information synced to the practice's PIMS.
 
 > **The central idea:** a fluent note is not necessarily an accurate note, so clinical information stays traceable to its source and every generated document is reviewed by a veterinary professional.
 

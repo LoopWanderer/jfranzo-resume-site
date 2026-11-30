@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-Fireflies.ai is an AI meeting assistant, founded in 2016, that records, transcribes, summarizes and analyzes meetings. Its notetaker joins Zoom, Google Meet and Microsoft Teams calls, and its desktop app, Chrome extension and mobile apps capture meetings without a bot or in person. It is used by sales, recruiting and customer success teams, and by other teams that depend heavily on conversations.
-
-Users get live and post-meeting transcripts with speaker names, summaries and action items, and they can ask questions about one meeting or their whole workspace with AskFred, in Slack, or from AI assistants such as Claude and ChatGPT through the Fireflies MCP server. Once a meeting is processed, its transcript, decisions, tasks, topics and people feed search, analytics, CRM workflows and other automations.
+Fireflies.ai is an AI meeting assistant that records, transcribes, summarizes and analyzes meetings on Zoom, Google Meet and Microsoft Teams. Users get transcripts with speaker names, summaries and action items, and can ask questions across their meetings with AskFred, in Slack or through the Fireflies MCP server.
 
 > **The central idea:** every conversation becomes reusable organizational memory. A transcript is not the final output; it is the foundation for an AI knowledge and automation layer.
 

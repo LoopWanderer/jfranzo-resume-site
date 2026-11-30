@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-Layla is an AI travel agent, based in Berlin and now part of Expedia Group, that turns natural-language travel requests into structured, personalized and bookable itineraries. The AI plans the trip with live prices; when the traveler is ready to book, a human travel advisor checks every detail, completes the booking and stays in touch with the traveler on WhatsApp.
-
-A traveler simply describes the trip, such as a 10-day honeymoon in Japan from Miami under $7,000. Layla extracts the constraints and preferences, searches real travel inventory, builds a multi-city route, selects hotels and experiences, organizes activities geographically, calculates the cost and builds a day-by-day itinerary. Follow-up requests like "Spend one less night in Tokyo" update only the affected parts of the trip while preserving the rest.
+Layla is an AI travel agent, now part of Expedia Group, that turns natural-language travel requests into personalized, bookable itineraries with live prices. Follow-up requests like "Spend one less night in Tokyo" update only the affected parts of the trip, and a human travel advisor completes every booking.
 
 > **The central idea:** the AI understands the traveler and plans the experience. The application owns the trip. Verified services own the facts. A human advisor confirms every booking.
 

@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-Coursebox is an AI-native learning platform that helps educators, independent course creators and organizations turn existing knowledge into structured, interactive training. It combines AI-assisted course creation, conversational course editing, document-grounded tutoring, assessments, learner management, analytics and course commerce in one multi-tenant SaaS product.
-
-Instead of treating AI as a separate chatbot, Coursebox places it throughout the learning lifecycle: it helps an author plan a course, transforms source material into lessons, edits content through structured operations, answers learner questions from approved course knowledge and supports rubric-based assessment. The LMS provides the operational foundation around it: permissions, enrollments, progress, grading, completion, certificates, reporting and payments.
+Coursebox is an AI-native learning platform that helps educators, course creators and organizations turn existing knowledge into structured, interactive training. AI helps authors plan courses, turns source material into lessons, edits content through structured operations, answers learner questions from approved course knowledge and supports assessment.
 
 > **The central idea:** AI assists and people remain in control. Courses are stored as sections, lessons and typed content blocks, and generated content is editable, versioned and explicitly published by an authorized user.
 

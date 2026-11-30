@@ -62,9 +62,7 @@ order: 2
 
 ## Overview
 
-Aloan is a commercial lending platform for banks, credit unions and other lenders. It covers the work behind a business loan, from the first borrower application and document collection through financial analysis, credit policy evaluation, approval, closing and covenant monitoring.
-
-The platform combines a lending workflow application with AI document intelligence and a deterministic financial analysis engine. Fragmented borrower documents and manual underwriting tasks become a structured, traceable process, while credit decisions stay with authorized lending professionals.
+Aloan is a commercial lending platform for banks, credit unions and other lenders. It combines AI document intelligence with a deterministic financial analysis engine, taking a business loan from application through credit policy evaluation, approval, closing and covenant monitoring.
 
 > **The central idea:** AI reads and organizes the evidence; deterministic software calculates the numbers; policy rules evaluate the requirements; human professionals make the credit decision.
 

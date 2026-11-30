@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-SportsVisio is an AI-powered sports video intelligence platform that turns ordinary game footage into structured statistics, player analytics, searchable events, shot charts, highlight clips and AI-generated insights. It serves leagues, academies, schools, tournaments and clubs: administrators who upload games, coaches and analysts who study them, and players who want their stats and highlights.
-
-It needs no specialized tracking hardware. From standard basketball footage recorded on phones, fixed cameras or sports camera systems, the platform detects the court, players, teams, jersey numbers, the ball, possessions and game events, and turns them into a structured game timeline: who did what, when, where on the court, with what result, linked to the exact video segment. Box scores, shot charts, Film Room, highlights, recaps and the AI Assistant Coach all read from that one structure.
+SportsVisio is an AI-powered sports video intelligence platform for leagues, schools, clubs and coaches. From standard basketball footage, with no tracking hardware, it detects players, jersey numbers, the ball and game events, and turns them into box scores, shot charts, highlights and AI-generated insights.
 
 > **The central idea:** video is the input, but structured game intelligence is the real product.
 

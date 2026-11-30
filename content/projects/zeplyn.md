@@ -59,9 +59,7 @@ skills:
 
 ## Overview
 
-Zeplyn is an AI-powered wealth-management operations platform for financial advisory firms. It serves advisors, client service associates, operations and compliance teams, administrators and firm leadership, and brings together client intelligence, meeting capture, document understanding, AI-assisted research, meeting preparation, tasks, workflow automation and firm-level insights.
-
-Rather than acting as a standalone transcription tool or a generic chatbot, Zeplyn connects AI reasoning to structured business data and controlled actions across the systems a firm already uses: CRMs, portfolio platforms, the custodian, email, calendars, meetings and phone. Client conversations and disconnected financial data become source-backed records, tasks and drafts that advisors review and approve.
+Zeplyn is an AI-powered wealth-management operations platform for financial advisory firms. It connects AI reasoning to the CRMs, portfolio platforms, email, calendars and meetings a firm already uses, turning client conversations and financial data into source-backed records, tasks and drafts that advisors review and approve.
 
 > **The central idea:** AI interprets information and prepares work; deterministic software, explicit permissions and human approval govern consequential actions.
 

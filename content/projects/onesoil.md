@@ -64,9 +64,7 @@ skills:
 
 ## Overview
 
-OneSoil is a precision-agriculture platform for farmers, agronomists and agribusinesses. It turns satellite, weather, soil, machinery and crop data into practical field decisions: it builds a digital history for every field, detects changes and anomalies, identifies productivity patterns, generates variable-rate application (VRA) maps, supports soil sampling and field trials, ranks the fields that need attention each day, and answers natural-language follow-up questions about the farm.
-
-Users add fields by drawing them, selecting detected boundaries, importing GIS files or importing from John Deere Operations Center. Once a field is activated, OneSoil collects its satellite history, calculates vegetation and moisture indices, loads weather, analyzes past seasons and builds long-term productivity zones, then keeps monitoring it as new imagery and weather arrive. Different techniques handle different problems: computer vision for boundaries, time-series models for crops, deterministic analytics for zones and anomalies, and an LLM agent for explanation.
+OneSoil is a precision-agriculture platform for farmers, agronomists and agribusinesses. It turns satellite, weather, soil and machinery data into field decisions: it detects field boundaries and anomalies, builds productivity zones and variable-rate maps, ranks the fields that need attention each day, and answers follow-up questions.
 
 > **The central idea:** Facts come from analytics services, agricultural constraints from a rules engine, and reasoning and explanation from the LLM.
 

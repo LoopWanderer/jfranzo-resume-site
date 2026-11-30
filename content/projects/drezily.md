@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-Drezily is an AI fashion search and styling platform for women in the United States. It brings products from 100+ fashion retailers, including Amazon, Bloomingdale's, Macy's, Nordstrom, Revolve, ASOS and Net-a-Porter, into one place, so a shopper can search all of them with one sentence, one photo or one product link. Its AI stylist, Zily, learns the shopper's taste from a short style quiz and from what she saves and clicks, sends a daily Outfit of the Day, plans looks for events and trips, and builds complete outfits from real, in-stock products.
-
-The product is free for shoppers. Drezily earns affiliate commissions when a shopper buys at a retailer, and brands can connect their product feeds directly. The platform runs a loop: collect products, sizes, prices and stock; understand them by tagging fashion attributes; match the same item across stores; personalize search and ranking; hand off to the retailer with a tracked affiliate link; and learn from searches, saves, clicks and commission reports.
+Drezily is an AI fashion search and styling platform for women in the United States. It brings products from 100+ retailers into one place, searchable with one sentence, one photo or one product link, and its AI stylist, Zily, builds complete outfits from real, in-stock products.
 
 > **The central idea:** the LLM chooses filters; the search engine chooses products. Zily never picks products from its own knowledge, so answers stay grounded in real stock and real prices.
 

@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-Riviera is an AI-powered guest communications and hotel operations platform. It gives hotels and hotel groups one way to manage guest conversations across phone, SMS, WhatsApp, email and website chat, in 10+ languages, while connecting those conversations to the information and systems hotel staff already use.
-
-A guest can call to ask about check-in, book a spa appointment, request a late check-out or report a service issue. Riviera understands the request, retrieves the relevant property information, identifies the guest and stay when permitted, and then answers directly, executes an approved action, or transfers the conversation to staff. Staff can monitor active calls, take over when necessary, and inspect the actions an agent performed.
+Riviera is an AI-powered guest communications and hotel operations platform. Hotels manage guest conversations across phone, SMS, WhatsApp, email and website chat in 10+ languages, and the AI answers directly, executes an approved action or transfers the conversation to staff, who can take over when necessary.
 
 > **The central idea:** Riviera turns hotel guest conversations into accurate answers and verified operational actions, while keeping hotel staff in control.
 

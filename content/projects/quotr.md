@@ -63,9 +63,7 @@ skills:
 
 ## Overview
 
-Quotr is an AI-powered construction preconstruction platform that connects drawing analysis, quantity takeoff, cost estimating and proposal preparation in one workspace. It serves general contractors, subcontractors (electrical, framing, drywall, plumbing, roofing), estimating teams, developers and small construction businesses.
-
-Users upload a drawing package, review AI-extracted information, perform or correct takeoffs, connect quantities to cost items and assemblies, calculate and audit an estimate, and generate a proposal while keeping links to the original drawings. Computer vision and language models interpret unstructured construction documents, while the application keeps control over measurements, pricing, permissions and approvals.
+Quotr is an AI-powered preconstruction platform for contractors and estimating teams that connects drawing analysis, quantity takeoff, cost estimating and proposal preparation. Computer vision and language models interpret construction documents, while the application keeps control over measurements, pricing and approvals.
 
 > **The central idea:** every important estimate value is explainable and traceable to its source drawing, measurement, cost assumption or user decision.
 

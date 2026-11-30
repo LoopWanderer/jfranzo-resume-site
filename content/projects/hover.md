@@ -63,9 +63,7 @@ order: 4
 
 ## Overview
 
-Hover is an AI-powered property intelligence platform that turns smartphone photos and interior scans into an accurate digital representation of a building. It serves construction, roofing, remodeling and insurance workflows, connecting property capture, 3D reconstruction, measurements, AI home visualization, material selection, takeoffs, estimates, proposals, agreements, material ordering and inspections.
-
-A contractor or homeowner captures the property with a native phone app. The images go through computer vision processing, camera pose and depth estimation, 3D reconstruction and semantic building understanding to produce a structured Property Digital Twin. Measurements, 3D design, AI visualization, material takeoff, estimate, proposal, agreement and order all reference that same model.
+Hover is an AI-powered property intelligence platform for construction, roofing, remodeling and insurance workflows. Smartphone photos and interior scans go through computer vision and 3D reconstruction to produce a structured Property Digital Twin that measurements, design, estimates and material orders all reference.
 
 > **The central idea:** capture a property once, build a structured digital twin from it, and reuse the same data for design, measurement, estimating, sales and construction. AI-generated images are not the product; the digital twin is the source of truth.
 

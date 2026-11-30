@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-Sonant is an AI-powered voice and operations platform for property and casualty (P&C) insurance agencies. It handles the work around customer phone calls: answering, understanding requests, identifying customers, collecting quote information, scheduling appointments, routing sensitive matters to employees, and documenting each interaction in the agency's existing systems. Its users are agency owners, administrators, producers, customer-service representatives and supervisors.
-
-A caller speaks naturally. The voice agent transcribes and interprets the request, applies agency-specific rules, retrieves permitted customer context and invokes approved tools: it answers with verified information, creates a lead or task, books an appointment, or transfers the caller to an employee. For calls handled by people, the AI Note Taker turns call audio into a transcript, structured summary, extracted fields and an agency activity record.
+Sonant is an AI-powered voice and operations platform for property and casualty (P&C) insurance agencies. Its voice agent answers calls, identifies customers, collects quote information, books appointments and routes sensitive matters to employees, and the AI Note Taker turns staff calls into summaries and agency records.
 
 > **The central idea:** conversation → verified context → authorized action → structured business record → measurable outcome.
 

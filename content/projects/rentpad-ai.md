@@ -62,9 +62,7 @@ skills:
 
 ## Overview
 
-RentPad is an AI property manager for self-managing landlords and owner-operators, built to "automate rent follow-up, maintenance coordination, and portfolio reporting from one command center." Most small landlords run their rentals next to a full-time job, with rent in one app, repairs in text threads, leases in email attachments and books rebuilt in a spreadsheet at tax time.
-
-RentPad puts these jobs in one system and adds an AI layer that keeps routine work moving: tenants pay rent online, messages and maintenance requests reach one inbox where the AI drafts or sends replies, requests become prioritized work orders, and payments flow into the ledger and QuickBooks. The owner picks how much the AI may do alone, approves sensitive actions and can see every step in the run log.
+RentPad is an AI property manager for self-managing landlords and owner-operators. It brings rent, messages, maintenance and the ledger into one system, with an AI layer that drafts or sends replies, turns requests into prioritized work orders and asks the owner to approve sensitive actions.
 
 > **The central idea:** RentPad calls it "Operator in the loop": automation should "reduce busywork without making decisions invisible, especially in payments, communication, and maintenance."
 

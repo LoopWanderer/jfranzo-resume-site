@@ -61,9 +61,7 @@ skills:
 
 ## Overview
 
-Magnetic is an AI-powered tax preparation platform for CPA firms and professional tax preparation businesses in the United States. A firm creates a taxpayer engagement, uploads the source documents, and receives a prepared draft return for its own tax software. The firm keeps final responsibility for approving, signing and filing the return.
-
-Behind that, Magnetic classifies the documents, extracts structured facts, links each fact to its original source, reconciles duplicates and conflicting values, runs deterministic tax calculations, and enters the return into the firm's tax software. Automated QA compares the prepared return against its evidence, and a professional review workflow lets a qualified reviewer check assumptions, exceptions and calculations before delivery.
+Magnetic is an AI-powered tax preparation platform for CPA firms and tax preparation businesses in the United States. A firm uploads a taxpayer's source documents and receives a prepared draft return for its own tax software, with every fact linked to its source and checked by automated QA and a qualified reviewer.
 
 > **The central idea:** Magnetic turns fragmented taxpayer documents into a traceable, professionally reviewable tax-return preparation workflow.
 
