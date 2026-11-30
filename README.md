@@ -42,7 +42,12 @@ Open [http://localhost:3000](http://localhost:3000).
     active filters with a "Show all projects" link.
 - **Blog posts** — `content/blog/*.mdx`. Duplicate `welcome-to-the-blog.mdx`,
   set `draft: false` when ready to publish (draft posts render at their URL but
-  are hidden from `/blog` and the sitemap).
+  are hidden from `/blog` and the sitemap). Post images live in
+  `public/images/blog/<slug>/` (WebP); embed them with
+  `<Figure src="..." width="1200" height="800" alt="..." caption="..." />`,
+  which links to the full-size file. Pass every prop as a plain string:
+  next-mdx-remote strips `{…}` expressions from MDX. `cover` becomes the post's
+  social preview image.
 - **Resume PDF** — `public/resume.pdf` is a generated placeholder built from the
   same data as the site. Regenerate it (or replace it with a designed PDF) any
   time the resume content changes.

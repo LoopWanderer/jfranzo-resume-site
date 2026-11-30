@@ -19,7 +19,27 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) return {};
-  return { title: post.title, description: post.excerpt };
+  // A page-level openGraph/twitter object replaces the layout's rather than
+  // merging with it, so restate the image (falling back to the site banner).
+  const images = [post.cover ?? "/images/banner.png"];
+  return {
+    title: post.title,
+    description: post.excerpt,
+    openGraph: {
+      title: post.title,
+      description: post.excerpt,
+      type: "article",
+      publishedTime: post.date,
+      tags: post.tags,
+      images,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.excerpt,
+      images,
+    },
+  };
 }
 
 export default async function BlogPostPage({
