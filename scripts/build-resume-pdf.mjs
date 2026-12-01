@@ -1,6 +1,10 @@
 // Builds the resume PDF (public/ + personal.resumePdf) from src/lib/data.ts,
-// so the downloadable resume always matches the site. Renders HTML and prints it with headless Chrome
-// (or Edge/Chromium); set CHROME_PATH to use a specific browser.
+// so the downloadable resume always matches the site. Renders HTML and prints
+// it with headless Chrome (or Edge/Chromium); set CHROME_PATH to use a
+// specific browser.
+//
+// Layout: a navy header band, a shaded sidebar (skills, education) and a main
+// column (summary, experience).
 //
 // Usage: npm run resume:pdf
 
@@ -23,7 +27,50 @@ const esc = (s) =>
     // Keep number ranges such as "90–95%" on one line.
     .replace(/\d[\d.,]*–\d[\d.,]*%?/g, (m) => `<span class="nb">${m}</span>`);
 
+// Real spaces keep the text wrappable and readable by applicant tracking
+// systems; the non-breaking one stops a line from starting with the dot.
+const SEP = `&nbsp;<span class="sep">·</span> `;
 const linkedinLabel = personal.linkedin.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+
+const contact = [
+  esc(personal.location),
+  `<a href="mailto:${esc(personal.email)}">${esc(personal.email)}</a>`,
+  esc(personal.phone),
+  `<a href="${esc(personal.linkedin)}">${esc(linkedinLabel)}</a>`,
+  `<a href="https://${esc(personal.domain)}">${esc(personal.domain)}</a>`,
+].join(SEP);
+
+const skills = skillGroups
+  .map(
+    (g) => `<div class="group">
+        <h3>${esc(g.category)}</h3>
+        <p>${g.skills.map(esc).join(SEP)}</p>
+      </div>`,
+  )
+  .join("\n      ");
+
+const schools = education
+  .map(
+    (e) => `<div class="school">
+        <p class="degree">${esc(e.degree)}</p>
+        <p>${esc(e.school)}${SEP}<span class="meta">${esc(e.period)}</span></p>
+      </div>`,
+  )
+  .join("\n      ");
+
+const jobs = experience
+  .map(
+    (job) => `<div class="job">
+        <div class="job-head">
+          <p><span class="role">${esc(job.role)}</span>${SEP}<span class="company">${esc(job.company)}</span></p>
+          <p class="meta">${esc(job.period)}${SEP}${esc(job.location)}</p>
+        </div>
+        <ul>
+          ${job.highlights.map((h) => `<li>${esc(h)}</li>`).join("\n          ")}
+        </ul>
+      </div>`,
+  )
+  .join("\n      ");
 
 const html = `<!doctype html>
 <html lang="en">
@@ -31,68 +78,91 @@ const html = `<!doctype html>
 <meta charset="utf-8">
 <title>${esc(personal.name)} – Resume</title>
 <style>
-  @page { size: Letter; margin: 0.5in 0.6in; }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: Helvetica, Arial, sans-serif; font-size: 9.5pt; line-height: 1.38; color: #1a1a1a; }
+  :root {
+    --band: #1f2b4b;
+    --navy: #1f3864;
+    --ink: #1c1c1c;
+    --muted: #595f6b;
+    --panel: #e9edf4;
+  }
+  @page { size: Letter; margin: 0.3in 0.4in; }
+  * {
+    box-sizing: border-box; margin: 0; padding: 0;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  body {
+    font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+    font-size: 10pt; line-height: 1.26; color: var(--ink);
+  }
   a { color: inherit; text-decoration: none; }
-  h1 { font-size: 21pt; letter-spacing: 0.05em; text-transform: uppercase; }
-  .title { font-size: 12pt; font-weight: 700; margin-top: 2pt; }
-  .muted { color: #4a4a4a; }
-  .tagline { margin-top: 3pt; }
-  .contact { margin-top: 2pt; }
-  h2 { font-size: 10pt; letter-spacing: 0.14em; text-transform: uppercase; border-bottom: 0.75pt solid #9a9a9a; padding-bottom: 2pt; margin: 13pt 0 6pt; }
-  .skills p { margin-bottom: 2.5pt; }
-  .job { margin-bottom: 10pt; break-inside: avoid; }
-  .row { display: flex; justify-content: space-between; gap: 12pt; }
-  .role { font-weight: 700; }
-  .period, .nb { white-space: nowrap; }
-  ul { margin: 4pt 0 0 13pt; }
-  li { margin-bottom: 2.5pt; padding-left: 2pt; }
+  .nb { white-space: nowrap; }
+  .sep { margin: 0 0.12em; }
+
+  header { background: var(--band); color: #fff; text-align: center; padding: 8pt 14pt 7pt; }
+  h1 {
+    font-size: 20pt; font-weight: 700; line-height: 1.15;
+    letter-spacing: 0.3em; padding-left: 0.3em; /* balance the trailing letter-spacing */
+    text-transform: uppercase;
+  }
+  .headline { font-size: 11pt; color: #e2e7f0; margin-top: 2pt; }
+  .contact { font-size: 8.5pt; color: #a8b3c8; margin-top: 2pt; }
+
+  .cols { display: grid; grid-template-columns: 2.45in 1fr; column-gap: 0.2in; margin-top: 0.13in; }
+  aside { background: var(--panel); padding: 8pt 9pt 8pt; font-size: 9pt; line-height: 1.17; }
+
+  h2 {
+    font-size: 10pt; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--navy); border-bottom: 1.5pt solid var(--navy);
+    padding-bottom: 1.5pt; margin-bottom: 5pt; break-after: avoid;
+  }
+  section + section { margin-top: 11pt; }
+
+  .group { margin-bottom: 3pt; break-inside: avoid; }
+  .group h3 { font-size: 9.5pt; font-weight: 700; color: var(--navy); }
+  .group p { color: var(--muted); }
+  .degree { font-weight: 700; color: var(--navy); }
+  .meta { font-style: italic; color: var(--muted); }
+
+  .job + .job { margin-top: 8pt; }
+  .job-head { break-after: avoid; }
+  .role { font-weight: 700; color: var(--navy); }
+  .company { font-weight: 700; }
+  .job-head .sep { color: var(--muted); }
+  ul { list-style: none; margin-top: 2pt; }
+  li { position: relative; padding-left: 9pt; margin-top: 1.5pt; break-inside: avoid; }
+  li::before { content: "•"; position: absolute; left: 0; font-weight: 700; }
 </style>
 </head>
 <body>
   <header>
     <h1>${esc(personal.name)}</h1>
-    <p class="title">${esc(personal.title)}</p>
-    <p class="tagline muted">${esc(personal.tagline)}</p>
-    <p class="contact muted">${[
-      esc(personal.location),
-      `<a href="mailto:${esc(personal.email)}">${esc(personal.email)}</a>`,
-      esc(personal.phone),
-      `<a href="${esc(personal.linkedin)}">${esc(linkedinLabel)}</a>`,
-      `<a href="https://${esc(personal.domain)}">${esc(personal.domain)}</a>`,
-    ].join(" · ")}</p>
+    <p class="headline">${esc(personal.title)}&nbsp;<span class="sep">|</span> ${esc(personal.tagline)}</p>
+    <p class="contact">${contact}</p>
   </header>
 
-  <h2>Summary</h2>
-  <p>${esc(personal.summary)}</p>
+  <div class="cols">
+    <aside>
+      <section>
+      <h2>Skills</h2>
+      ${skills}
+      </section>
+      <section>
+      <h2>Education</h2>
+      ${schools}
+      </section>
+    </aside>
 
-  <h2>Skills</h2>
-  <div class="skills">
-    ${skillGroups
-      .map((g) => `<p><b>${esc(g.category)}:</b> ${g.skills.map(esc).join(" · ")}</p>`)
-      .join("\n    ")}
+    <main>
+      <section>
+      <h2>Summary</h2>
+      <p>${esc(personal.summary)}</p>
+      </section>
+      <section>
+      <h2>Experience</h2>
+      ${jobs}
+      </section>
+    </main>
   </div>
-
-  <h2>Experience</h2>
-  ${experience
-    .map(
-      (job) => `<section class="job">
-    <div class="row"><span><span class="role">${esc(job.role)}</span> · ${esc(job.company)}</span><span class="period muted">${esc(job.period)}</span></div>
-    <p class="muted">${esc(job.location)}</p>
-    <ul>
-      ${job.highlights.map((h) => `<li>${esc(h)}</li>`).join("\n      ")}
-    </ul>
-  </section>`,
-    )
-    .join("\n  ")}
-
-  <h2>Education</h2>
-  ${education
-    .map(
-      (e) => `<div class="row"><span><span class="role">${esc(e.degree)}</span> · ${esc(e.school)}</span><span class="period muted">${esc(e.period)}</span></div>`,
-    )
-    .join("\n  ")}
 </body>
 </html>
 `;
@@ -140,4 +210,8 @@ try {
   fs.rmSync(tmp, { recursive: true, force: true });
 }
 
-console.log(`wrote ${path.relative(ROOT, OUT)} (${fs.statSync(OUT).size} bytes)`);
+const pages = Number(fs.readFileSync(OUT, "latin1").match(/\/Type\s*\/Pages\b[^>]*?\/Count\s+(\d+)/)?.[1]);
+console.log(`wrote ${path.relative(ROOT, OUT)} (${fs.statSync(OUT).size} bytes, ${pages || "?"} page(s))`);
+if (pages > 1) {
+  console.warn("warning: the resume no longer fits on one page; trim content or tighten the layout.");
+}
