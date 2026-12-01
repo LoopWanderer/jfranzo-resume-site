@@ -20,18 +20,17 @@ gallery:
   - src: "/images/projects/hover/5-how-it-works.webp"
     caption: "How it works: architecture and measured results"
 stack:
+  - "Python"
   - "PyTorch"
   - "TensorFlow"
+  - "OpenCV"
   - "COLMAP + MiDaS"
   - "DeepLabv3+"
   - "GANs (SPADE)"
-  - "NVIDIA Triton"
-  - "Python / FastAPI"
-  - "Go / gRPC"
-  - "Next.js + Three.js"
-  - "Swift / Kotlin"
-  - "PostgreSQL / PostGIS"
-  - "Temporal on GKE"
+  - "NVIDIA Triton / TensorRT"
+  - "Kubeflow Pipelines"
+  - "Weights & Biases"
+  - "GKE"
 metrics:
   - value: "1–2%"
     label: "Median roof-area error vs laser"
@@ -53,10 +52,10 @@ skills:
   - "Deep Learning"
   - "Generative Adversarial Network"
   - "MLOps"
-  - "ARKit"
-  - "Three.js"
-  - "FastAPI"
-  - "Golang"
+  - "TensorFlow"
+  - "OpenCV"
+  - "Python"
+  - "Kubernetes"
 featured: true
 order: 4
 ---
@@ -115,9 +114,7 @@ I worked at Hover as an AI engineer on its capture-to-estimate platform. Hover's
 
 | Layer | Technologies |
 | --- | --- |
-| Frontend | Next.js, React, TypeScript, Tailwind CSS, Three.js, React Three Fiber |
-| Mobile | Swift, SwiftUI, ARKit, Kotlin, Jetpack Compose, ARCore |
-| Backend and data | Python / FastAPI, Go, gRPC, PostgreSQL / PostGIS, Redis, BigQuery, Temporal, Pub/Sub |
+| Language and data | Python, BigQuery |
 | Computer vision | PyTorch, TensorFlow, OpenCV, COLMAP, MiDaS, DPT, DeepLabv3+ (Detectron2), M-LSD, Open3D |
 | Generative AI | SPADE (GAN image translation), diffusion research (SR3, Palette) |
 | ML platform | NVIDIA Triton, ONNX, TensorRT, Kubeflow Pipelines, Weights & Biases, lakeFS, Labelbox |

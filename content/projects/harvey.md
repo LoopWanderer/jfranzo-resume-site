@@ -28,7 +28,6 @@ stack:
   - "Azure AI Content Safety"
   - "PostgreSQL"
   - "Redis"
-  - "React / Next.js"
   - "Azure AKS"
 metrics:
   - value: "0.90–0.94"
@@ -105,7 +104,6 @@ I worked at Harvey as an AI engineer on LLMs, RAG and document intelligence. I b
 
 | Layer | Technologies |
 | --- | --- |
-| Frontend | Next.js, React, TypeScript, Tailwind CSS, TipTap, Server-Sent Events |
 | Backend | Python, FastAPI, Pydantic, SQLAlchemy 2.0, Harvey Job Framework |
 | AI engine | Retrieval pipeline (semantic chunking, dense retrieval, re-ranking), LangSmith, Azure AI Content Safety |
 | Models | GPT-4, GPT-4 Turbo, GPT-3.5 Turbo and fine-tuned GPT-3.5 Turbo (Azure OpenAI), OpenAI text-embedding-ada-002 |
