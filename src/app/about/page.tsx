@@ -53,7 +53,7 @@ export default function AboutPage() {
         </p>
         <p>
           I have a strong full-stack background with Python, JavaScript/TypeScript, React,
-          Next.js, Node.js, the MERN stack, REST APIs, SQL/NoSQL, Kafka, Flink, and
+          Next.js, Node.js, the MERN stack, REST APIs, SQL/NoSQL, Kafka, and
           cloud-native architectures on AWS, Azure, and GCP. I work across frontend,
           backend, AI pipelines, infrastructure, and model serving to deliver products end
           to end.
