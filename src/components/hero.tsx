@@ -13,7 +13,11 @@ const container = {
 
 const item = {
   hidden: { opacity: 0, y: 18 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] as const } },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] as const },
+  },
 };
 
 export function Hero() {
@@ -33,7 +37,7 @@ export function Hero() {
             <span className="absolute inline-flex size-full animate-ping rounded-full bg-accent-3 opacity-75" />
             <span className="relative inline-flex size-2 rounded-full bg-accent-3" />
           </span>
-          Open to Lead / Senior AI Engineer roles &amp; select client work
+          Open to work
         </motion.p>
 
         <motion.h1
@@ -44,7 +48,10 @@ export function Hero() {
           <span className="text-gradient">{personal.title}</span>
         </motion.h1>
 
-        <motion.p variants={item} className="mt-6 max-w-xl text-lg text-muted md:mx-0 mx-auto">
+        <motion.p
+          variants={item}
+          className="mt-6 max-w-xl text-lg text-muted md:mx-0 mx-auto"
+        >
           {personal.heroLines[0]} {personal.heroLines[1]}
         </motion.p>
 
@@ -57,7 +64,10 @@ export function Hero() {
             className="group inline-flex items-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-transform hover:scale-[1.03]"
           >
             View Case Studies
-            <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
+            <ArrowRight
+              size={16}
+              className="transition-transform group-hover:translate-x-1"
+            />
           </Link>
           <Link
             href="/resume"
