@@ -12,7 +12,7 @@ export const personal = {
   // /resume.pdf redirects here (next.config.ts).
   resumePdf: "/James-Franzo-Resume.pdf",
   summary:
-    "Senior AI Engineer with 8+ years building production Generative AI, Agentic AI, and Computer Vision systems. Specialized in LLM fine-tuning, RAG, multi-agent orchestration, multimodal AI, and end-to-end MLOps/LLMOps pipelines. Deep hands-on expertise in PyTorch, TensorFlow, diffusion models, and applied deep learning across NLP, vision, and multimodal domains.",
+    "Senior AI Engineer with 8+ years taking AI products from research and prototype to production, with 40 production AI projects delivered across property, legal, lending, healthcare, retail, and media. Core expertise in generative AI and LLM applications (AI agents and multi-agent workflows, RAG, fine-tuning, and conversational and voice AI), plus computer vision, NLP, and the MLOps/LLMOps that keeps them reliable in production: evaluation, model serving, monitoring, and guardrails.",
   heroLines: [
     "I build AI systems that ship, not just demos.",
     "8+ years turning research into production — agents, RAG, and vision at scale.",
@@ -183,7 +183,7 @@ export const experience: ExperienceEntry[] = [
     period: "Jun 2024 – Aug 2026",
     location: "Remote · Alexandria, VA",
     summary:
-      "Leading agentic AI and LLMOps initiatives, architecting multi-agent systems and vertical AI products end-to-end for enterprise clients.",
+      "Led agentic AI and LLMOps initiatives, architecting multi-agent systems and vertical AI products end-to-end for enterprise clients.",
     highlights: [
       "Architected multi-agent AI workflows (LangChain, AutoGen, CrewAI) — autonomous task decomposition, tool use, and orchestration across enterprise pipelines.",
       "Built vertical AI products end-to-end: domain-specific RAG pipelines, vector retrieval, and fine-tuned models (LoRA/PEFT) for industry-specific tasks.",

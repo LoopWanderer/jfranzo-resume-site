@@ -40,8 +40,9 @@ Open [http://localhost:3000](http://localhost:3000).
     each case study page link to a filtered list (e.g.
     `/projects?area=computer-vision`, `?skill=langgraph`), which shows the
     active filters with a "Show all projects" link.
-- **Blog posts** — `content/blog/*.mdx`. Duplicate `welcome-to-the-blog.mdx`,
-  set `draft: false` when ready to publish (draft posts render at their URL but
+- **Blog posts** — `content/blog/*.mdx`. Copy the frontmatter of an existing
+  post (`title`, `slug`, `excerpt`, `date`, `tags`, `cover`, `draft`) and set
+  `draft: false` when ready to publish (draft posts render at their URL but
   are hidden from `/blog` and the sitemap). Post images live in
   `public/images/blog/<slug>/` (WebP); embed them with
   `<Figure src="..." width="1200" height="800" alt="..." caption="..." />`,
