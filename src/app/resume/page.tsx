@@ -4,7 +4,7 @@ import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 import { Timeline } from "@/components/timeline";
 import { SkillsGrid } from "@/components/skills-grid";
-import { personal, education } from "@/lib/data";
+import { personal, education, resumeDownloadName } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Resume",
@@ -21,8 +21,8 @@ export default function ResumePage() {
           description={personal.tagline}
         />
         <a
-          href="/resume.pdf"
-          download
+          href={personal.resumePdf}
+          download={resumeDownloadName}
           className="inline-flex items-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-transform hover:scale-[1.03]"
         >
           <Download size={16} />

@@ -48,9 +48,13 @@ Open [http://localhost:3000](http://localhost:3000).
   which links to the full-size file. Pass every prop as a plain string:
   next-mdx-remote strips `{…}` expressions from MDX. `cover` becomes the post's
   social preview image.
-- **Resume PDF** — `public/resume.pdf` is a generated placeholder built from the
-  same data as the site. Regenerate it (or replace it with a designed PDF) any
-  time the resume content changes.
+- **Resume PDF** — `public/James-Franzo-Resume.pdf` is built from the same data
+  as the site (`src/lib/data.ts`) by `npm run resume:pdf`, which prints it with
+  a local Chrome, Edge or Chromium (set `CHROME_PATH` to pick one). Re-run it
+  any time the resume content changes. The URL comes from `personal.resumePdf`
+  (the old `/resume.pdf` redirects to it); the name it is saved under,
+  `James-Franzo-Resume (Senior AI Engineer, Remote or Pensacola FL).pdf`, comes
+  from `resumeDownloadName`, built from your name, title and location.
 
 ## Contact form
 
