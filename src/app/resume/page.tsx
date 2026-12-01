@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function ResumePage() {
   return (
-    <div className="mx-auto max-w-4xl px-6 py-20">
+    <div className="mx-auto max-w-5xl px-6 py-20">
       <div className="flex flex-wrap items-end justify-between gap-6">
         <SectionHeading
           eyebrow="Resume"
@@ -33,21 +33,27 @@ export default function ResumePage() {
       <Reveal className="mt-10 text-muted">{personal.summary}</Reveal>
 
       <div className="mt-14">
-        <p className="font-mono text-xs uppercase tracking-[0.15em] text-accent">Skills</p>
+        <p className="font-mono text-xs uppercase tracking-[0.15em] text-accent">
+          Skills
+        </p>
         <div className="mt-6">
           <SkillsGrid />
         </div>
       </div>
 
       <div className="mt-16">
-        <p className="font-mono text-xs uppercase tracking-[0.15em] text-accent">Experience</p>
+        <p className="font-mono text-xs uppercase tracking-[0.15em] text-accent">
+          Experience
+        </p>
         <div className="mt-6">
           <Timeline />
         </div>
       </div>
 
       <Reveal className="mt-16 rounded-2xl border border-border bg-card p-6">
-        <p className="font-mono text-xs uppercase tracking-[0.15em] text-accent">Education</p>
+        <p className="font-mono text-xs uppercase tracking-[0.15em] text-accent">
+          Education
+        </p>
         {education.map((e) => (
           <div key={e.degree} className="mt-3">
             <p className="font-semibold">{e.degree}</p>
