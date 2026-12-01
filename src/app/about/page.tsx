@@ -26,7 +26,7 @@ export default function AboutPage() {
         <div>
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-accent">About</p>
           <h1 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
-            The short version, and the long one
+            {personal.name}
           </h1>
           <p className="mt-4 text-muted">{personal.location}</p>
         </div>
@@ -34,44 +34,44 @@ export default function AboutPage() {
 
       <Reveal delay={0.05} className="prose prose-invert-custom mt-12 max-w-none text-foreground/90">
         <p>
-          I&rsquo;m a Senior AI Engineer with 8+ years spent moving deep learning out of
-          notebooks and into production — first in computer vision, then in the
-          document-heavy world of legal AI, and now leading agentic AI and LLMOps work
-          for enterprise clients.
+          Senior AI Engineer with 8+ years of experience building production software
+          across AI, machine learning, cloud platforms, and modern web applications.
         </p>
         <p>
-          It started at <strong>Hover</strong>, building the CV pipelines that turn a
-          handful of smartphone photos into an accurate 3D model of a house — semantic
-          segmentation, HDR fusion, 3D reconstruction, and later diffusion-based image
-          enhancement, all running at real production volume where accuracy and
-          inference cost both mattered.
+          I take AI products from research and prototype to production, covering
+          architecture, development, deployment, and continuous improvement. I&rsquo;ve
+          delivered 40 production AI projects across industries including property,
+          legal, lending, healthcare, retail, and media.
         </p>
         <p>
-          At <strong>Harvey</strong>, the problem shifted from pixels to paragraphs:
-          building RAG pipelines that could ground legal AI in real source documents —
-          contracts, case law, scanned filings — reliably enough for legal
-          professionals to actually trust the output. That&rsquo;s where I got serious
-          about the unglamorous parts of RAG: chunking strategy, re-ranking, and
-          measuring hallucination rate like it&rsquo;s a production metric, because it is.
+          My core expertise is generative AI and LLM applications: AI agents and
+          multi-agent workflows, retrieval-augmented generation (RAG), fine-tuning, and
+          conversational and voice AI. I also build computer vision, NLP, deep learning,
+          recommendation, and forecasting systems, along with the MLOps/LLMOps that keeps
+          them reliable in production: evaluation, model serving, monitoring, and
+          guardrails.
         </p>
         <p>
-          Now at <strong>Belitsoft</strong>, I&rsquo;m leading agentic AI and LLMOps
-          initiatives — architecting multi-agent systems that plan, use tools, and
-          complete real work autonomously, backed by the eval, observability, and
-          guardrail infrastructure that makes autonomy safe to ship to enterprise
-          clients.
+          I have a strong full-stack background with Python, JavaScript/TypeScript, React,
+          Next.js, Node.js, the MERN stack, REST APIs, SQL/NoSQL, Kafka, Flink, and
+          cloud-native architectures on AWS, Azure, and GCP. I work across frontend,
+          backend, AI pipelines, infrastructure, and model serving to deliver products end
+          to end.
         </p>
         <p>
-          Across all three, the throughline is the same: I care less about a model
-          being clever in a demo and more about a system being correct, observable, and
-          fast enough to trust in production. I also build the full stack around the
-          model — APIs, pipelines, and the frontends people actually use — because an
-          AI system nobody can operate isn&rsquo;t a product yet.
+          I use AI-assisted development tools such as Claude Code, Cursor, and UX Pilot to
+          speed up development, debugging, prototyping, and documentation, while holding a
+          high bar for architecture, security, testing, performance, and reliability.
         </p>
         <p>
-          Outside of work, I&rsquo;m usually still building — this site included, which
-          leans on the same stack (Next.js, TypeScript, a bit of animation) I&rsquo;d use
-          for a client&rsquo;s product.
+          My approach combines technical depth with business understanding. I build
+          scalable, maintainable systems that solve real user and operational problems,
+          and I deliver them iteratively, with clear communication, practical
+          documentation, and measurable results.
+        </p>
+        <p>
+          <strong>Goal:</strong> build useful AI products quickly, engineer them properly,
+          and make sure they scale reliably.
         </p>
       </Reveal>
 

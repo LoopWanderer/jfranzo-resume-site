@@ -84,7 +84,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: "AI Dev Tools",
-    skills: ["Claude Code", "Cursor", "Augment Code", "UX Pilot"],
+    skills: ["Claude Code", "Cursor", "UX Pilot"],
   },
 ];
 
