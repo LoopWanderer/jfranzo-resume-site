@@ -52,26 +52,46 @@ Open [http://localhost:3000](http://localhost:3000).
 - **Resume PDF** — `public/James-Franzo-Resume.pdf` is built from the same data
   as the site (`src/lib/data.ts`) by `npm run resume:pdf`, which prints it with
   a local Chrome, Edge or Chromium (set `CHROME_PATH` to pick one). Re-run it
-  any time the resume content changes. The URL comes from `personal.resumePdf`
-  (the old `/resume.pdf` redirects to it); the name it is saved under,
+  any time the resume content changes. The URL comes from `personal.resumePdf`;
+  the name the Download button saves it under,
   `James-Franzo-Resume (Senior AI Engineer, Remote or Pensacola FL).pdf`, comes
   from `resumeDownloadName`, built from your name, title and location.
 
 ## Contact form
 
-`src/app/api/contact/route.ts` sends through [Resend](https://resend.com) if
-`RESEND_API_KEY` is set (`.env.local`, and in your host's env vars for
-production). Without a key, the form falls back to opening the visitor's email
-client with the message pre-filled — so it works with zero setup, just less
-seamlessly.
+The site is fully static, so the form has no server to send mail from: it opens
+the visitor's email app with their message filled in, addressed to
+`personal.email`.
 
-```bash
-RESEND_API_KEY=...
-RESEND_FROM_EMAIL="Portfolio <you@yourdomain.com>"   # optional, needs a verified Resend domain
-```
+## Deploying (GitHub Pages)
 
-## Deploying
+`next.config.ts` sets `output: "export"`, so `npm run build` writes a static
+site to `out/`. `.github/workflows/deploy.yml` builds it and publishes it to
+GitHub Pages on every push to `main`.
 
-Built for [Vercel](https://vercel.com/new): import the repo, point the
-`jfranzo.com` domain at it in Project Settings → Domains, add the `RESEND_*`
-env vars, deploy.
+Because the export has no server, the site can't use `headers()`,
+`redirects()`, route handlers that read the request, server actions, or
+`next/image` optimization (images are served as-is). Metadata routes such as
+`robots.ts` and `sitemap.ts` need `export const dynamic = "force-static"`.
+
+One-time setup:
+
+1. Repo → Settings → Pages → **Source: GitHub Actions**. On a free GitHub plan
+   the repo must be public.
+2. Account Settings → Pages → **Add a verified domain** (`jfranzo.com`), and add
+   the `_github-pages-challenge-…` TXT record it shows at the DNS host.
+3. DNS for `jfranzo.com` (delete the registrar's default parking records first):
+
+   | Type  | Host  | Value                                                                      |
+   | ----- | ----- | -------------------------------------------------------------------------- |
+   | A     | apex  | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
+   | AAAA  | apex  | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
+   | CNAME | `www` | `loopwanderer.github.io`                                                   |
+
+4. Repo → Settings → Pages → **Custom domain**: `jfranzo.com`, save, wait for
+   the DNS check to pass, then tick **Enforce HTTPS** (the certificate can
+   take up to an hour).
+
+Until the custom domain is set, the site at
+`loopwanderer.github.io/jfranzo-resume-site/` loads without styles, because
+the export expects to be served from the domain root.

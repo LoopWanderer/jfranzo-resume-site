@@ -8,8 +8,7 @@ export const personal = {
   linkedin: "https://www.linkedin.com/in/james-franzo-a57a33344/",
   github: "https://github.com/LoopWanderer",
   domain: "jfranzo.com",
-  // Clean URL of the resume PDF, built by `npm run resume:pdf`. The old
-  // /resume.pdf redirects here (next.config.ts).
+  // Clean URL of the resume PDF, built by `npm run resume:pdf`.
   resumePdf: "/James-Franzo-Resume.pdf",
   summary:
     "Senior AI Engineer with 8+ years taking AI products from research and prototype to production, with 40 production AI projects delivered across property, legal, lending, healthcare, retail, and media. Core expertise in generative AI and LLM applications (AI agents and multi-agent workflows, RAG, fine-tuning, and conversational and voice AI), plus computer vision, NLP, and the MLOps/LLMOps that keeps them reliable in production: evaluation, model serving, monitoring, and guardrails.",
@@ -21,7 +20,8 @@ export const personal = {
 
 // Name the resume is saved under, so it stands out in a recruiter's Downloads
 // folder: "James-Franzo-Resume (Senior AI Engineer, Remote or Pensacola FL).pdf".
-// Set by the Download button and by a Content-Disposition header (next.config.ts).
+// Set by the Download button's `download` attribute (a static host can't send a
+// Content-Disposition header, so opening the PDF in the browser keeps its URL name).
 // Windows forbids / \ : * ? " < > | in filenames, so keep them out of the title.
 export const resumeDownloadName = `${personal.name.replace(/ /g, "-")}-Resume (${
   personal.title

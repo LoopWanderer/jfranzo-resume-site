@@ -1,28 +1,13 @@
 import type { NextConfig } from "next";
-import { personal, resumeDownloadName } from "./src/lib/data";
 
+// Static export for GitHub Pages: `next build` writes plain HTML/CSS/JS to out/.
+// A static host has no server, so this config can't use headers(), redirects(),
+// route handlers that read the request, or the built-in image optimizer.
 const nextConfig: NextConfig = {
+  output: "export",
   images: {
-    dangerouslyAllowSVG: true,
-    contentDispositionType: "attachment",
-    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
-  },
-  async headers() {
-    return [
-      // Open the resume in the browser, but save it under the full name.
-      {
-        source: personal.resumePdf,
-        headers: [
-          { key: "Content-Disposition", value: `inline; filename="${resumeDownloadName}"` },
-        ],
-      },
-    ];
-  },
-  async redirects() {
-    return [
-      // The resume PDF used to live at /resume.pdf; keep old links working.
-      { source: "/resume.pdf", destination: personal.resumePdf, permanent: true },
-    ];
+    // Images in public/ are already WebP/JPEG at display size; serve them as-is.
+    unoptimized: true,
   },
 };
 
