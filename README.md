@@ -1,4 +1,4 @@
-# jfranzo.com — Portfolio Site
+# jfranzo.us — Portfolio Site
 
 Next.js 16 · TypeScript · Tailwind CSS v4 · Framer Motion · MDX
 
@@ -78,9 +78,9 @@ One-time setup:
 
 1. Repo → Settings → Pages → **Source: GitHub Actions**. On a free GitHub plan
    the repo must be public.
-2. Account Settings → Pages → **Add a verified domain** (`jfranzo.com`), and add
+2. Account Settings → Pages → **Add a verified domain** (`jfranzo.us`), and add
    the `_github-pages-challenge-…` TXT record it shows at the DNS host.
-3. DNS for `jfranzo.com` (delete the registrar's default parking records first):
+3. DNS for `jfranzo.us` (delete the registrar's default parking records first):
 
    | Type  | Host  | Value                                                                      |
    | ----- | ----- | -------------------------------------------------------------------------- |
@@ -88,10 +88,12 @@ One-time setup:
    | AAAA  | apex  | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
    | CNAME | `www` | `loopwanderer.github.io`                                                   |
 
-4. Repo → Settings → Pages → **Custom domain**: `jfranzo.com`, save, wait for
+4. Repo → Settings → Pages → **Custom domain**: `jfranzo.us`, save, wait for
    the DNS check to pass, then tick **Enforce HTTPS** (the certificate can
    take up to an hour).
 
-Until the custom domain is set, the site at
-`loopwanderer.github.io/jfranzo-resume-site/` loads without styles, because
-the export expects to be served from the domain root.
+The repo is named `loopwanderer.github.io` (a GitHub user site), so it is
+served from the domain root; `loopwanderer.github.io` and `www.jfranzo.us`
+both redirect to `jfranzo.us`. The export expects the domain root: renaming
+the repo to anything else would serve it from a subpath, where it loads
+without styles.

@@ -7,7 +7,7 @@ export const personal = {
   phone: "(850) 943-1100",
   linkedin: "https://www.linkedin.com/in/james-franzo-a57a33344/",
   github: "https://github.com/LoopWanderer",
-  domain: "jfranzo.com",
+  domain: "jfranzo.us",
   // Clean URL of the resume PDF, built by `npm run resume:pdf`.
   resumePdf: "/James-Franzo-Resume.pdf",
   summary:
